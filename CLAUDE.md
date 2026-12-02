@@ -8,9 +8,16 @@ This repo lists train lines and stations in the Greater Tokyo area (Tokyo, Kanag
   - Columns: `operator, line_name_en, line_name_ja, line_code, category, terminus_a, terminus_b, prefectures, status, notes`
   - `status` is one of `operating`, `under construction`, `suspended`.
 - `tokyo_train_stations.csv`: one row per station per line, in running order from `terminus_a` to `terminus_b`.
-  - Columns: `operator, line_name_en, branch, seq, station_name_en, station_name_ja, latitude, longitude, notes`
+  - Columns: `operator, line_name_en, line_name_ja, branch, seq, station_name_en, station_name_ja, station_name_kana, latitude, longitude, notes`
   - `operator` + `line_name_en` match a row in `tokyo_train_lines.csv`. `branch` is blank for the main line; `seq` restarts at 1 for each branch.
-  - Most stations and coordinates come from Mini Tokyo 3D's open data (`data/railways.json` and `data/stations.json` in github.com/nagix/mini-tokyo-3d). Shinkansen, cable cars, the Disney Resort Line and planned lines were added by hand; planned stations have no coordinates.
+  - English names use Hepburn without macrons, with each hyphenated part capitalized (e.g. `Naka-Meguro`, `Hachimanyama`). The same station is spelled the same on every line.
+  - Sources:
+    - Station lists and most coordinates: Mini Tokyo 3D's open data (`data/railways.json` and `data/stations.json` in github.com/nagix/mini-tokyo-3d).
+    - Kana readings, and coordinates for Shinkansen and Disney Resort Line stations: github.com/Seo-4d696b75/station_database (`out/main/station.json`, built from ekidata.jp).
+    - Hakone Tozan Cable Car coordinates: github.com/piuccio/open-data-jp-railway-stations.
+    - Other cable cars and the Chuo Shinkansen planned stations: coordinates stated on Japanese Wikipedia.
+    - Shinkansen, cable car, Disney Resort Line and planned-line station lists were added by hand.
+  - Approximate coordinates are labelled in `notes`. Three planned Blue Line extension stations have no published site, so they have no coordinates.
 - Separate multiple values inside a field with `; ` and avoid commas, so both files stay valid CSV without quoting.
 
 ## Workflow: push every change straight to prod
