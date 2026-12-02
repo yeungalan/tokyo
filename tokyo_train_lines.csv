@@ -1,0 +1,142 @@
+operator,line_name_en,line_name_ja,line_code,category,terminus_a,terminus_b,prefectures,status,notes
+JR East,Yamanote Line,山手線,JY,Commuter rail,Loop,Loop,Tokyo,operating,Loop via Tokyo / Shinagawa / Shibuya / Shinjuku / Ikebukuro / Ueno
+JR East,Chuo Line (Rapid),中央線快速,JC,Commuter rail,Tokyo,Takao,Tokyo,operating,Some trains continue to Otsuki (Yamanashi) or onto the Ome Line
+JR East,Chuo-Sobu Line (Local),中央・総武線各駅停車,JB,Commuter rail,Mitaka,Chiba,Tokyo; Chiba,operating,Some trains run through to the Tokyo Metro Tozai Line
+JR East,Keihin-Tohoku Line / Negishi Line,京浜東北線・根岸線,JK,Commuter rail,Omiya,Ofuna,Saitama; Tokyo; Kanagawa,operating,Keihin-Tohoku (Omiya - Yokohama) + Negishi Line (Yokohama - Ofuna)
+JR East,Saikyo Line,埼京線,JA,Commuter rail,Osaki,Omiya,Tokyo; Saitama,operating,Through service with the Kawagoe / Rinkai / Sotetsu lines
+JR East,Kawagoe Line,川越線,JA,Commuter rail,Omiya,Komagawa,Saitama,operating,Omiya - Kawagoe section runs through with the Saikyo Line
+JR East,Shonan-Shinjuku Line,湘南新宿ライン,JS,Commuter rail,Omiya,Ofuna,Saitama; Tokyo; Kanagawa,operating,Links the Utsunomiya / Takasaki lines with the Tokaido / Yokosuka lines via Shinjuku
+JR East,Ueno-Tokyo Line,上野東京ライン,JU,Commuter rail,Ueno,Tokyo,Tokyo,operating,Links the Utsunomiya / Takasaki / Joban lines with the Tokaido Line
+JR East,Utsunomiya Line,宇都宮線,JU,Commuter rail,Ueno,Kuroiso,Tokyo; Saitama; Ibaraki; Tochigi,operating,Nickname for the Tokyo-area section of the Tohoku Main Line
+JR East,Takasaki Line,高崎線,JU,Commuter rail,Omiya,Takasaki,Saitama; Gunma,operating,Trains start from Ueno / Tokyo / Shinjuku
+JR East,Tokaido Line,東海道線,JT,Commuter rail,Tokyo,Atami,Tokyo; Kanagawa; Shizuoka,operating,Some trains continue to Ito or Numazu
+JR East,Yokosuka Line,横須賀線,JO,Commuter rail,Tokyo,Kurihama,Tokyo; Kanagawa,operating,Through service with the Sobu Line (Rapid)
+JR East,Sobu Line (Rapid),総武快速線,JO,Commuter rail,Tokyo,Chiba,Tokyo; Chiba,operating,Trains continue to Narita Airport / Kimitsu / Kazusa-Ichinomiya
+JR East,Sobu Main Line,総武本線,,Commuter rail,Chiba,Choshi,Chiba,operating,Officially Tokyo - Choshi; this row covers the section east of Chiba
+JR East,Joban Line (Rapid),常磐線快速,JJ,Commuter rail,Ueno,Toride,Tokyo; Chiba; Ibaraki,operating,Some trains start at Shinagawa; the Joban Line continues to Mito / Iwaki / Sendai
+JR East,Joban Line (Local),常磐線各駅停車,JL,Commuter rail,Ayase,Toride,Tokyo; Chiba; Ibaraki,operating,Through service with the Tokyo Metro Chiyoda Line
+JR East,Keiyo Line,京葉線,JE,Commuter rail,Tokyo,Soga,Tokyo; Chiba,operating,Serves Maihama (Tokyo Disney Resort); branch Ichikawa-Shiohama - Nishi-Funabashi
+JR East,Musashino Line,武蔵野線,JM,Commuter rail,Fuchuhommachi,Nishi-Funabashi,Tokyo; Saitama; Chiba,operating,Outer orbital line; some trains continue onto the Keiyo Line
+JR East,Nambu Line,南武線,JN,Commuter rail,Kawasaki,Tachikawa,Kanagawa; Tokyo,operating,Branch Shitte - Hama-Kawasaki
+JR East,Yokohama Line,横浜線,JH,Commuter rail,Higashi-Kanagawa,Hachioji,Kanagawa; Tokyo,operating,Many trains run through to Sakuragicho via the Negishi Line
+JR East,Ome Line,青梅線,JC,Commuter rail,Tachikawa,Okutama,Tokyo,operating,Through service with the Chuo Line (Rapid)
+JR East,Itsukaichi Line,五日市線,JC,Commuter rail,Haijima,Musashi-Itsukaichi,Tokyo,operating,
+JR East,Hachiko Line,八高線,,Commuter rail,Hachioji,Kuragano,Tokyo; Saitama; Gunma,operating,Electrified Hachioji - Komagawa; diesel north of Komagawa; trains continue to Takasaki
+JR East,Sagami Line,相模線,,Commuter rail,Chigasaki,Hashimoto,Kanagawa,operating,
+JR East,Tsurumi Line,鶴見線,JI,Commuter rail,Tsurumi,Ogimachi,Kanagawa,operating,Branches to Umi-Shibaura and Okawa
+JR East,Uchibo Line,内房線,,Commuter rail,Soga,Awa-Kamogawa,Chiba,operating,
+JR East,Sotobo Line,外房線,,Commuter rail,Chiba,Awa-Kamogawa,Chiba,operating,
+JR East,Narita Line,成田線,,Commuter rail,Sakura,Matsugishi,Chiba,operating,Branches Abiko - Narita and Narita - Narita Airport (Narita Express route)
+JR East,Togane Line,東金線,,Commuter rail,Oami,Naruto,Chiba,operating,
+JR East,Kururi Line,久留里線,,Commuter rail,Kisarazu,Kazusa-Kameyama,Chiba,operating,Non-electrified
+JR East,Kashima Line,鹿島線,,Commuter rail,Katori,Kashima Soccer Stadium,Chiba; Ibaraki,operating,Mostly in Ibaraki
+JR East,Tohoku Shinkansen,東北新幹線,,Shinkansen,Tokyo,Shin-Aomori,Tokyo; Saitama; Tochigi; Fukushima; Miyagi; Iwate; Aomori,operating,Also carries Hokkaido / Yamagata / Akita Shinkansen trains from Tokyo
+JR East,Joetsu Shinkansen,上越新幹線,,Shinkansen,Omiya,Niigata,Saitama; Gunma; Niigata,operating,Trains start from Tokyo via the Tohoku Shinkansen tracks
+JR East,Hokuriku Shinkansen,北陸新幹線,,Shinkansen,Takasaki,Tsuruga,Gunma; Nagano; Niigata; Toyama; Ishikawa; Fukui,operating,Trains start from Tokyo via the Tohoku / Joetsu Shinkansen tracks
+JR East,Haneda Airport Access Line,羽田空港アクセス線,,Commuter rail,Tamachi,Haneda Airport,Tokyo,under construction,East Yamanote route; opening targeted for FY2031
+JR Central,Tokaido Shinkansen,東海道新幹線,,Shinkansen,Tokyo,Shin-Osaka,Tokyo; Kanagawa; Shizuoka; Aichi; Gifu; Shiga; Kyoto; Osaka,operating,Tokyo-area stops: Tokyo / Shinagawa / Shin-Yokohama / Odawara
+JR Central,Gotemba Line,御殿場線,,Commuter rail,Kozu,Numazu,Kanagawa; Shizuoka,operating,
+JR Central,Chuo Shinkansen (SCMaglev),中央新幹線,,Maglev,Shinagawa,Nagoya,Tokyo; Kanagawa; Yamanashi; Nagano; Gifu; Aichi,under construction,Opening delayed to 2034 or later
+Tokyo Metro,Ginza Line,銀座線,G,Subway,Shibuya,Asakusa,Tokyo,operating,Oldest subway line in Asia (1927)
+Tokyo Metro,Marunouchi Line,丸ノ内線,M,Subway,Ogikubo,Ikebukuro,Tokyo,operating,Branch Nakano-Sakaue - Honancho (Mb)
+Tokyo Metro,Hibiya Line,日比谷線,H,Subway,Naka-Meguro,Kita-Senju,Tokyo,operating,Through service with the Tobu Skytree Line
+Tokyo Metro,Tozai Line,東西線,T,Subway,Nakano,Nishi-Funabashi,Tokyo; Chiba,operating,Through service with JR Chuo-Sobu Line and Toyo Rapid Line
+Tokyo Metro,Chiyoda Line,千代田線,C,Subway,Yoyogi-Uehara,Kita-Ayase,Tokyo,operating,Through service with Odakyu Line and JR Joban Line (Local)
+Tokyo Metro,Yurakucho Line,有楽町線,Y,Subway,Wakoshi,Shin-Kiba,Saitama; Tokyo,operating,Through service with Tobu Tojo and Seibu lines
+Tokyo Metro,Hanzomon Line,半蔵門線,Z,Subway,Shibuya,Oshiage,Tokyo,operating,Through service with Tokyu Den-en-toshi and Tobu Skytree lines
+Tokyo Metro,Namboku Line,南北線,N,Subway,Meguro,Akabane-Iwabuchi,Tokyo,operating,Through service with Tokyu Meguro Line and Saitama Rapid Railway; shares Meguro - Shirokane-Takanawa with Toei Mita Line
+Tokyo Metro,Fukutoshin Line,副都心線,F,Subway,Wakoshi,Shibuya,Saitama; Tokyo,operating,Through service with Tokyu Toyoko / Minatomirai / Tobu Tojo / Seibu lines
+Tokyo Metro,Yurakucho Line extension,有楽町線延伸,Y,Subway,Toyosu,Sumiyoshi,Tokyo,under construction,Opening targeted for the mid-2030s
+Tokyo Metro,Namboku Line extension,南北線延伸,N,Subway,Shirokane-Takanawa,Shinagawa,Tokyo,under construction,Opening targeted for the mid-2030s
+Toei,Asakusa Line,都営浅草線,A,Subway,Nishi-Magome,Oshiage,Tokyo,operating,Through service with Keikyu / Keisei / Hokuso / Shibayama; Haneda - Narita airport link
+Toei,Mita Line,都営三田線,I,Subway,Meguro,Nishi-Takashimadaira,Tokyo,operating,Through service with the Tokyu Meguro Line
+Toei,Shinjuku Line,都営新宿線,S,Subway,Shinjuku,Motoyawata,Tokyo; Chiba,operating,Through service with the Keio Line via the Keio New Line
+Toei,Oedo Line,都営大江戸線,E,Subway,Tochomae (loop),Hikarigaoka,Tokyo,operating,6-shaped loop line
+Toei,Toden Arakawa Line (Tokyo Sakura Tram),都電荒川線（東京さくらトラム）,SA,Tram,Minowabashi,Waseda,Tokyo,operating,Last remaining Toei streetcar line
+Toei,Nippori-Toneri Liner,日暮里・舎人ライナー,NT,AGT,Nippori,Minumadai-Shinsuikoen,Tokyo,operating,
+Tokyu,Toyoko Line,東横線,TY,Commuter rail,Shibuya,Yokohama,Tokyo; Kanagawa,operating,Through service with Minatomirai Line and Tokyo Metro Fukutoshin Line
+Tokyu,Meguro Line,目黒線,MG,Commuter rail,Meguro,Hiyoshi,Tokyo; Kanagawa,operating,Through service with Namboku / Mita lines and the Tokyu Shin-Yokohama Line
+Tokyu,Den-en-toshi Line,田園都市線,DT,Commuter rail,Shibuya,Chuo-Rinkan,Tokyo; Kanagawa,operating,Through service with the Tokyo Metro Hanzomon Line
+Tokyu,Oimachi Line,大井町線,OM,Commuter rail,Oimachi,Mizonokuchi,Tokyo; Kanagawa,operating,
+Tokyu,Ikegami Line,池上線,IK,Commuter rail,Gotanda,Kamata,Tokyo,operating,
+Tokyu,Tokyu Tamagawa Line,東急多摩川線,TM,Commuter rail,Tamagawa,Kamata,Tokyo,operating,
+Tokyu,Setagaya Line,世田谷線,SG,Tram,Sangen-jaya,Shimo-Takaido,Tokyo,operating,
+Tokyu,Kodomonokuni Line,こどもの国線,KD,Commuter rail,Nagatsuta,Kodomonokuni,Kanagawa,operating,
+Tokyu,Tokyu Shin-Yokohama Line,東急新横浜線,SH,Commuter rail,Hiyoshi,Shin-Yokohama,Kanagawa,operating,Opened 2023; connects with the Sotetsu Shin-Yokohama Line
+Odakyu,Odawara Line,小田原線,OH,Commuter rail,Shinjuku,Odawara,Tokyo; Kanagawa,operating,Romancecar to Hakone-Yumoto; through service with Tokyo Metro Chiyoda Line
+Odakyu,Enoshima Line,江ノ島線,OE,Commuter rail,Sagami-Ono,Katase-Enoshima,Kanagawa,operating,
+Odakyu,Tama Line,多摩線,OT,Commuter rail,Shin-Yurigaoka,Karakida,Kanagawa; Tokyo,operating,
+Keio,Keio Line,京王線,KO,Commuter rail,Shinjuku,Keio-Hachioji,Tokyo,operating,Includes the Keio New Line (Shinjuku - Sasazuka) with through service to Toei Shinjuku Line
+Keio,Sagamihara Line,相模原線,KO,Commuter rail,Chofu,Hashimoto,Tokyo; Kanagawa,operating,
+Keio,Takao Line,高尾線,KO,Commuter rail,Kitano,Takaosanguchi,Tokyo,operating,Access to Mt. Takao
+Keio,Keibajo Line,競馬場線,KO,Commuter rail,Higashi-Fuchu,Fuchukeiba-seimommae,Tokyo,operating,Serves Tokyo Racecourse
+Keio,Dobutsuen Line,動物園線,KO,Commuter rail,Takahatafudo,Tama-Dobutsukoen,Tokyo,operating,Serves Tama Zoo
+Keio,Inokashira Line,井の頭線,IN,Commuter rail,Shibuya,Kichijoji,Tokyo,operating,
+Seibu,Ikebukuro Line,池袋線,SI,Commuter rail,Ikebukuro,Agano,Tokyo; Saitama,operating,Through service with Tokyo Metro Yurakucho / Fukutoshin lines
+Seibu,Seibu Chichibu Line,西武秩父線,SI,Commuter rail,Agano,Seibu-Chichibu,Saitama,operating,Laview limited express from Ikebukuro
+Seibu,Seibu Yurakucho Line,西武有楽町線,SI,Commuter rail,Nerima,Kotake-Mukaihara,Tokyo,operating,
+Seibu,Toshima Line,豊島線,SI,Commuter rail,Nerima,Toshimaen,Tokyo,operating,Serves Warner Bros. Studio Tour Tokyo
+Seibu,Sayama Line,狭山線,SI,Commuter rail,Nishi-Tokorozawa,Seibukyujo-mae,Saitama,operating,Serves the Seibu Lions ballpark
+Seibu,Shinjuku Line,新宿線,SS,Commuter rail,Seibu-Shinjuku,Hon-Kawagoe,Tokyo; Saitama,operating,
+Seibu,Haijima Line,拝島線,SS,Commuter rail,Kodaira,Haijima,Tokyo,operating,
+Seibu,Seibuen Line,西武園線,SS,Commuter rail,Higashi-Murayama,Seibuen,Tokyo,operating,
+Seibu,Kokubunji Line,国分寺線,SK,Commuter rail,Kokubunji,Higashi-Murayama,Tokyo,operating,
+Seibu,Tamako Line,多摩湖線,ST,Commuter rail,Kokubunji,Tamako,Tokyo,operating,
+Seibu,Tamagawa Line,多摩川線,SW,Commuter rail,Musashi-Sakai,Koremasa,Tokyo,operating,Not connected to the rest of the Seibu network
+Seibu,Yamaguchi Line (Leo Liner),山口線（レオライナー）,SY,AGT,Tamako,Seibukyujo-mae,Tokyo; Saitama,operating,
+Tobu,Tobu Skytree Line,東武スカイツリーライン,TS,Commuter rail,Asakusa / Oshiage,Tobu-Dobutsu-Koen,Tokyo; Saitama,operating,Nickname for the Tokyo-area section of the Isesaki Line; through service with Hibiya / Hanzomon lines
+Tobu,Isesaki Line,伊勢崎線,TI,Commuter rail,Tobu-Dobutsu-Koen,Isesaki,Saitama; Gunma; Tochigi,operating,Section beyond the Skytree Line
+Tobu,Nikko Line,日光線,TN,Commuter rail,Tobu-Dobutsu-Koen,Tobu-Nikko,Saitama; Tochigi,operating,Spacia X limited express from Asakusa
+Tobu,Kameido Line,亀戸線,TS,Commuter rail,Hikifune,Kameido,Tokyo,operating,
+Tobu,Daishi Line,大師線,TS,Commuter rail,Nishiarai,Daishimae,Tokyo,operating,
+Tobu,Tobu Urban Park Line (Noda Line),東武アーバンパークライン（野田線）,TD,Commuter rail,Omiya,Funabashi,Saitama; Chiba,operating,
+Tobu,Tojo Line,東上線,TJ,Commuter rail,Ikebukuro,Yorii,Tokyo; Saitama,operating,Through service with Tokyo Metro Yurakucho / Fukutoshin lines
+Tobu,Ogose Line,越生線,TJ,Commuter rail,Sakado,Ogose,Saitama,operating,
+Keisei,Keisei Main Line,京成本線,KS,Commuter rail,Keisei-Ueno,Narita Airport,Tokyo; Chiba,operating,
+Keisei,Oshiage Line,押上線,KS,Commuter rail,Oshiage,Aoto,Tokyo,operating,Through service with the Toei Asakusa Line
+Keisei,Kanamachi Line,金町線,KS,Commuter rail,Keisei-Takasago,Keisei-Kanamachi,Tokyo,operating,
+Keisei,Chiba Line,千葉線,KS,Commuter rail,Keisei-Tsudanuma,Chiba-Chuo,Chiba,operating,
+Keisei,Chihara Line,千原線,KS,Commuter rail,Chiba-Chuo,Chiharadai,Chiba,operating,
+Keisei,Higashi-Narita Line,東成田線,KS,Commuter rail,Keisei-Narita,Higashi-Narita,Chiba,operating,
+Keisei,Narita Sky Access Line,成田スカイアクセス線,KS,Commuter rail,Keisei-Takasago,Narita Airport,Tokyo; Chiba,operating,Officially the Narita Airport Line; Skyliner route over Hokuso Line tracks
+Keisei,Matsudo Line,松戸線,,Commuter rail,Matsudo,Keisei-Tsudanuma,Chiba,operating,Formerly the Shin-Keisei Line (merged into Keisei in April 2025)
+Keikyu,Keikyu Main Line,京急本線,KK,Commuter rail,Sengakuji,Uraga,Tokyo; Kanagawa,operating,Through service with the Toei Asakusa Line
+Keikyu,Airport Line,空港線,KK,Commuter rail,Keikyu-Kamata,Haneda Airport Terminal 1-2,Tokyo,operating,Also serves Haneda Airport Terminal 3
+Keikyu,Daishi Line,大師線,KK,Commuter rail,Keikyu-Kawasaki,Kojimashinden,Kanagawa,operating,
+Keikyu,Zushi Line,逗子線,KK,Commuter rail,Kanazawa-Hakkei,Zushi-Hayama,Kanagawa,operating,
+Keikyu,Kurihama Line,久里浜線,KK,Commuter rail,Horinouchi,Misakiguchi,Kanagawa,operating,
+Sotetsu,Sotetsu Main Line,相鉄本線,SO,Commuter rail,Yokohama,Ebina,Kanagawa,operating,
+Sotetsu,Izumino Line,いずみ野線,SO,Commuter rail,Futamatagawa,Shonandai,Kanagawa,operating,
+Sotetsu,Sotetsu Shin-Yokohama Line,相鉄新横浜線,SO,Commuter rail,Nishiya,Shin-Yokohama,Kanagawa,operating,Through service to JR (Saikyo Line) and Tokyu (via Shin-Yokohama)
+Tokyo Monorail,Tokyo Monorail Haneda Airport Line,東京モノレール羽田空港線,MO,Monorail,Monorail Hamamatsucho,Haneda Airport Terminal 2,Tokyo,operating,
+Yurikamome,Yurikamome,ゆりかもめ,U,AGT,Shimbashi,Toyosu,Tokyo,operating,Serves Odaiba
+Tokyo Waterfront Area Rapid Transit,Rinkai Line,りんかい線,R,Commuter rail,Osaki,Shin-Kiba,Tokyo,operating,Through service with the JR Saikyo Line
+Tama Toshi Monorail,Tama Monorail,多摩都市モノレール,TT,Monorail,Kamikitadai,Tama-Center,Tokyo,operating,
+Metropolitan Intercity Railway,Tsukuba Express,つくばエクスプレス,TX,Commuter rail,Akihabara,Tsukuba,Tokyo; Saitama; Chiba; Ibaraki,operating,
+Takao Tozan Railway,Mt. Takao Cable Car,高尾登山電鉄（ケーブルカー）,,Funicular,Kiyotaki,Takaosan,Tokyo,operating,
+Mitake Tozan Railway,Mitake Tozan Cable Car,御岳登山鉄道（ケーブルカー）,,Funicular,Takimoto,Mitakesan,Tokyo,operating,
+Saitama Railway,Saitama Rapid Railway Line,埼玉高速鉄道線,SR,Subway,Akabane-Iwabuchi,Urawa-Misono,Tokyo; Saitama,operating,Through service with the Tokyo Metro Namboku Line; serves Saitama Stadium
+Saitama New Urban Transit,New Shuttle (Ina Line),ニューシャトル（伊奈線）,NS,AGT,Omiya,Uchijuku,Saitama,operating,
+Chichibu Railway,Chichibu Main Line,秩父本線,,Commuter rail,Hanyu,Mitsumineguchi,Saitama,operating,Seasonal SL steam train service
+Hokuso Railway,Hokuso Line,北総線,HS,Commuter rail,Keisei-Takasago,Inzai-Makinohara,Tokyo; Chiba,operating,
+Toyo Rapid Railway,Toyo Rapid Line,東葉高速線,TR,Commuter rail,Nishi-Funabashi,Toyo-Katsutadai,Chiba,operating,Through service with the Tokyo Metro Tozai Line
+Shibayama Railway,Shibayama Railway Line,芝山鉄道線,,Commuter rail,Higashi-Narita,Shibayama-Chiyoda,Chiba,operating,
+Chiba Urban Monorail,Chiba Monorail Line 1,千葉都市モノレール1号線,,Monorail,Chiba-Minato,Kencho-mae,Chiba,operating,Suspended monorail
+Chiba Urban Monorail,Chiba Monorail Line 2,千葉都市モノレール2号線,,Monorail,Chiba,Chishirodai,Chiba,operating,Suspended monorail
+Yamaman,Yamaman Yukarigaoka Line,山万ユーカリが丘線,,AGT,Yukarigaoka (loop),Yukarigaoka (loop),Chiba,operating,
+Maihama Resort Line,Disney Resort Line,ディズニーリゾートライン,,Monorail,Resort Gateway (loop),Resort Gateway (loop),Chiba,operating,Loops around Tokyo Disney Resort
+Ryutetsu,Ryutetsu Nagareyama Line,流鉄流山線,,Commuter rail,Mabashi,Nagareyama,Chiba,operating,
+Kominato Railway,Kominato Line,小湊鉄道線,,Commuter rail,Goi,Kazusa-Nakano,Chiba,operating,Non-electrified
+Isumi Railway,Isumi Line,いすみ線,,Commuter rail,Ohara,Kazusa-Nakano,Chiba,suspended,Service suspended after an October 2024 derailment; check current status
+Choshi Electric Railway,Choshi Electric Railway Line,銚子電気鉄道線,,Commuter rail,Choshi,Tokawa,Chiba,operating,
+Yokohama Municipal Subway,Blue Line,ブルーライン,B,Subway,Shonandai,Azamino,Kanagawa,operating,
+Yokohama Municipal Subway,Green Line,グリーンライン,G,Subway,Nakayama,Hiyoshi,Kanagawa,operating,Linear-motor subway
+Yokohama Municipal Subway,Blue Line extension,ブルーライン延伸,B,Subway,Azamino,Shin-Yurigaoka,Kanagawa,under construction,Opening targeted for 2030
+Yokohama Minatomirai Railway,Minatomirai Line,みなとみらい線,MM,Subway,Yokohama,Motomachi-Chukagai,Kanagawa,operating,Through service with the Tokyu Toyoko Line
+Yokohama Seaside Line,Kanazawa Seaside Line,金沢シーサイドライン,,AGT,Shin-Sugita,Kanazawa-Hakkei,Kanagawa,operating,
+Shonan Monorail,Shonan Monorail Enoshima Line,湘南モノレール江の島線,,Monorail,Ofuna,Shonan-Enoshima,Kanagawa,operating,Suspended monorail
+Enoshima Electric Railway,Enoden (Enoshima Line),江ノ島電鉄線,EN,Tram,Fujisawa,Kamakura,Kanagawa,operating,
+Izuhakone Railway,Daiyuzan Line,大雄山線,ID,Commuter rail,Odawara,Daiyuzan,Kanagawa,operating,
+Odakyu Hakone,Hakone Tozan Line,箱根登山電車（鉄道線）,OH,Mountain railway,Odawara,Gora,Kanagawa,operating,Switchback mountain railway; Odawara - Hakone-Yumoto served by Odakyu trains
+Odakyu Hakone,Hakone Tozan Cable Car,箱根登山ケーブルカー,,Funicular,Gora,Sounzan,Kanagawa,operating,
+Oyama Kanko Dentetsu,Oyama Cable Car,大山ケーブルカー,,Funicular,Oyama Cable,Afuri Jinja,Kanagawa,operating,
