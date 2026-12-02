@@ -66,7 +66,8 @@ Tokyu,Tokyu Shin-Yokohama Line,東急新横浜線,SH,Commuter rail,Hiyoshi,Shin-
 Odakyu,Odawara Line,小田原線,OH,Commuter rail,Shinjuku,Odawara,Tokyo; Kanagawa,operating,Romancecar to Hakone-Yumoto; through service with Tokyo Metro Chiyoda Line
 Odakyu,Enoshima Line,江ノ島線,OE,Commuter rail,Sagami-Ono,Katase-Enoshima,Kanagawa,operating,
 Odakyu,Tama Line,多摩線,OT,Commuter rail,Shin-Yurigaoka,Karakida,Kanagawa; Tokyo,operating,
-Keio,Keio Line,京王線,KO,Commuter rail,Shinjuku,Keio-Hachioji,Tokyo,operating,Includes the Keio New Line (Shinjuku - Sasazuka) with through service to Toei Shinjuku Line
+Keio,Keio Line,京王線,KO,Commuter rail,Shinjuku,Keio-Hachioji,Tokyo,operating,The parallel Keio New Line (Shinjuku - Sasazuka) is listed separately
+Keio,Keio New Line,京王新線,KO,Commuter rail,Shinjuku,Sasazuka,Tokyo,operating,Separate underground tracks beside the Keio Line with its own Shinjuku platforms; through service with the Toei Shinjuku Line
 Keio,Sagamihara Line,相模原線,KO,Commuter rail,Chofu,Hashimoto,Tokyo; Kanagawa,operating,
 Keio,Takao Line,高尾線,KO,Commuter rail,Kitano,Takaosanguchi,Tokyo,operating,Access to Mt. Takao
 Keio,Keibajo Line,競馬場線,KO,Commuter rail,Higashi-Fuchu,Fuchukeiba-Seimommae,Tokyo,operating,Serves Tokyo Racecourse
