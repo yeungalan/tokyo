@@ -1,0 +1,1045 @@
+station_seq,station_name_en,station_name_ja,day_type,direction_en,direction_ja,arrival,departure,train_number,train_type_en,train_type_ja,train_name_en,train_name_ja,destination_en,destination_ja
+1,Goi,五井,weekday,Inbound,上り,05:58,,2,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,06:24,,4,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,06:51,,6,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,07:19,,8,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,07:48,,10,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,08:53,,12,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,09:42,,14,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,10:22,,16,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,11:02,,18,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,11:42,,20,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,12:22,,22,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,13:02,,24,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,13:42,,26,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,14:22,,28,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,15:02,,30,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,15:42,,32,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,16:22,,34,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,17:02,,36,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,17:42,,38,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,18:22,,40,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,19:02,,42,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,19:42,,44,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,20:22,,46,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,21:02,,48,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,21:52,,50,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Inbound,上り,22:42,,52,Local,普通,,,Goi,五井
+1,Goi,五井,weekday,Outbound,下り,,06:07,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,06:34,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,07:03,5,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,07:32,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,08:23,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,09:13,11,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,09:53,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,10:33,15,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,11:13,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,11:53,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,12:33,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,13:13,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,13:53,25,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,14:33,27,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,15:13,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,15:53,31,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,16:33,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,17:13,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,17:53,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,18:33,39,Local,普通,,,Takataki,高滝
+1,Goi,五井,weekday,Outbound,下り,,19:13,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,19:53,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,20:33,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,21:23,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,22:13,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,weekday,Outbound,下り,,22:57,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Inbound,上り,05:58,,2A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,06:51,,6A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,07:19,,8A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,07:48,,10A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,08:53,,12A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,09:42,,14A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,10:22,,16A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,11:02,,18A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,11:42,,20A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,12:22,,22A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,13:02,,24A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,13:42,,26A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,14:22,,28A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,15:02,,30A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,15:42,,32A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,16:22,,34A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,17:02,,36A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,17:42,,38A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,18:22,,40A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,19:02,,42A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,19:42,,44A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,20:22,,46A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,21:02,,48A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,21:52,,50A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Inbound,上り,22:42,,52A,Local,普通,,,Goi,五井
+1,Goi,五井,saturday_holiday,Outbound,下り,,06:07,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,07:03,5A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,07:32,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,08:23,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,09:13,11A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,09:53,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,10:33,15A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,11:13,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,11:53,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,12:33,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,13:13,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,13:53,25A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,14:33,27A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,15:13,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,15:53,31A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,16:33,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,17:13,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,17:53,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,18:33,39A,Local,普通,,,Takataki,高滝
+1,Goi,五井,saturday_holiday,Outbound,下り,,19:13,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,19:53,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,20:33,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,21:23,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,22:13,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+1,Goi,五井,saturday_holiday,Outbound,下り,,22:57,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,05:54,2,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,06:21,4,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,06:48,6,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,07:16,8,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,07:45,10,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,08:50,12,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,09:39,14,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,10:19,16,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,10:59,18,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,11:39,20,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,12:19,22,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,12:59,24,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,13:39,26,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,14:19,28,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,14:59,30,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,15:39,32,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,16:19,34,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,16:59,36,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,17:39,38,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,18:19,40,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,18:59,42,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,19:39,44,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,20:19,46,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,20:59,48,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,21:49,50,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Inbound,上り,,22:39,52,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,06:11,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,06:38,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,07:07,5,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,07:36,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,08:27,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,09:17,11,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,09:57,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,10:37,15,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,11:17,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,11:57,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,12:37,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,13:17,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,13:57,25,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,14:37,27,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,15:17,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,15:57,31,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,16:37,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,17:17,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,17:57,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,18:37,39,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,19:17,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,19:57,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,20:37,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,21:27,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,22:17,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,weekday,Outbound,下り,,23:01,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,05:54,2A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,06:48,6A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,07:16,8A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,07:45,10A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,08:50,12A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,09:39,14A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,10:19,16A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,10:59,18A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,11:39,20A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,12:19,22A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,12:59,24A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,13:39,26A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,14:19,28A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,14:59,30A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,15:39,32A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,16:19,34A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,16:59,36A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,17:39,38A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,18:19,40A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,18:59,42A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,19:39,44A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,20:19,46A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,20:59,48A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,21:49,50A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Inbound,上り,,22:39,52A,Local,普通,,,Goi,五井
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,06:11,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,07:07,5A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,07:36,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,08:27,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,09:17,11A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,09:57,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,10:37,15A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,11:17,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,11:57,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,12:37,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,13:17,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,13:57,25A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,14:37,27A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,15:17,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,15:57,31A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,16:37,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,17:17,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,17:57,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,18:37,39A,Local,普通,,,Takataki,高滝
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,19:17,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,19:57,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,20:37,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,21:27,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,22:17,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+2,Kazusa-Murakami,上総村上,saturday_holiday,Outbound,下り,,23:01,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Inbound,上り,,05:50,2,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,06:16,4,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,06:43,6,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,07:11,8,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,07:40,10,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,08:45,12,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,09:34,14,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,10:14,16,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,10:54,18,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,11:34,20,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,12:14,22,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,12:54,24,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,13:34,26,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,14:14,28,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,14:54,30,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,15:34,32,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,16:14,34,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,16:54,36,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,17:34,38,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,18:14,40,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,18:54,42,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,19:34,44,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,20:14,46,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,20:54,48,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,21:44,50,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Inbound,上り,,22:34,52,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,weekday,Outbound,下り,,06:16,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,06:43,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,07:12,5,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,07:41,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,08:31,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,09:21,11,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,10:01,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,10:41,15,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,11:21,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,12:01,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,12:41,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,13:21,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,14:01,25,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,14:41,27,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,15:21,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,16:01,31,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,16:41,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,17:21,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,18:01,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,18:41,39,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,weekday,Outbound,下り,,19:21,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,20:01,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,20:41,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,21:31,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,22:21,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,weekday,Outbound,下り,,23:05,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,05:50,2A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,06:43,6A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,07:11,8A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,07:40,10A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,08:45,12A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,09:34,14A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,10:14,16A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,10:54,18A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,11:34,20A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,12:14,22A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,12:54,24A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,13:34,26A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,14:14,28A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,14:54,30A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,15:34,32A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,16:14,34A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,16:54,36A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,17:34,38A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,18:14,40A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,18:54,42A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,19:34,44A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,20:14,46A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,20:54,48A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,21:44,50A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Inbound,上り,,22:34,52A,Local,普通,,,Goi,五井
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,06:16,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,07:12,5A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,07:41,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,08:31,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,09:21,11A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,10:01,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,10:41,15A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,11:21,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,12:01,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,12:41,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,13:21,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,14:01,25A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,14:41,27A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,15:21,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,16:01,31A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,16:41,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,17:21,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,18:01,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,18:41,39A,Local,普通,,,Takataki,高滝
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,19:21,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,20:01,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,20:41,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,21:31,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,22:21,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+3,Amaariki,海士有木,saturday_holiday,Outbound,下り,,23:05,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,05:46,2,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,06:12,4,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,06:39,6,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,07:07,8,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,07:36,10,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,08:42,12,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,09:31,14,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,10:11,16,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,10:51,18,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,11:31,20,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,12:11,22,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,12:51,24,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,13:31,26,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,14:11,28,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,14:51,30,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,15:31,32,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,16:11,34,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,16:51,36,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,17:31,38,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,18:11,40,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,18:51,42,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,19:31,44,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,20:11,46,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,20:51,48,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,21:41,50,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Inbound,上り,,22:31,52,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,06:19,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,06:46,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,07:15,5,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,07:44,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,08:35,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,09:25,11,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,10:05,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,10:45,15,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,11:25,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,12:05,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,12:45,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,13:25,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,14:05,25,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,14:45,27,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,15:25,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,16:05,31,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,16:45,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,17:25,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,18:05,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,18:45,39,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,19:25,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,20:05,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,20:45,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,21:35,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,22:25,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,weekday,Outbound,下り,,23:09,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,05:46,2A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,06:39,6A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,07:07,8A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,07:36,10A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,08:42,12A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,09:31,14A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,10:11,16A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,10:51,18A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,11:31,20A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,12:11,22A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,12:51,24A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,13:31,26A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,14:11,28A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,14:51,30A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,15:31,32A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,16:11,34A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,16:51,36A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,17:31,38A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,18:11,40A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,18:51,42A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,19:31,44A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,20:11,46A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,20:51,48A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,21:41,50A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Inbound,上り,,22:31,52A,Local,普通,,,Goi,五井
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,06:19,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,07:15,5A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,07:44,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,08:35,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,09:25,11A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,10:05,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,10:45,15A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,11:25,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,12:05,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,12:45,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,13:25,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,14:05,25A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,14:45,27A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,15:25,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,16:05,31A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,16:45,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,17:25,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,18:05,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,18:45,39A,Local,普通,,,Takataki,高滝
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,19:25,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,20:05,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,20:45,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,21:35,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,22:25,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+4,Kazusa-Mitsumata,上総三又,saturday_holiday,Outbound,下り,,23:09,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,05:43,2,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,06:09,4,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,06:36,6,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,07:04,8,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,07:33,10,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,08:39,12,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,09:28,14,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,10:08,16,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,10:48,18,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,11:28,20,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,12:08,22,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,12:48,24,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,13:28,26,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,14:08,28,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,14:48,30,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,15:28,32,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,16:08,34,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,16:48,36,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,17:28,38,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,18:08,40,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,18:48,42,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,19:28,44,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,20:08,46,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,20:48,48,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,21:38,50,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Inbound,上り,,22:28,52,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,06:22,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,06:49,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,07:18,5,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,07:47,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,08:38,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,09:28,11,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,10:08,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,10:48,15,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,11:28,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,12:08,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,12:48,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,13:28,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,14:08,25,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,14:48,27,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,15:28,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,16:08,31,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,16:48,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,17:28,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,18:08,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,18:48,39,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,19:28,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,20:08,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,20:48,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,21:38,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,22:28,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,weekday,Outbound,下り,,23:12,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,05:43,2A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,06:36,6A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,07:04,8A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,07:33,10A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,08:39,12A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,09:28,14A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,10:08,16A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,10:48,18A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,11:28,20A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,12:08,22A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,12:48,24A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,13:28,26A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,14:08,28A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,14:48,30A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,15:28,32A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,16:08,34A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,16:48,36A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,17:28,38A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,18:08,40A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,18:48,42A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,19:28,44A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,20:08,46A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,20:48,48A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,21:38,50A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Inbound,上り,,22:28,52A,Local,普通,,,Goi,五井
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,06:22,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,07:18,5A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,07:47,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,08:38,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,09:28,11A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,10:08,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,10:48,15A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,11:28,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,12:08,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,12:48,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,13:28,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,14:08,25A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,14:48,27A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,15:28,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,16:08,31A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,16:48,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,17:28,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,18:08,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,18:48,39A,Local,普通,,,Takataki,高滝
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,19:28,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,20:08,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,20:48,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,21:38,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,22:28,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+5,Kazusa-Yamada,上総山田,saturday_holiday,Outbound,下り,,23:12,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Inbound,上り,,05:40,2,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,06:06,4,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,06:33,6,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,07:01,8,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,07:30,10,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,08:35,12,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,09:24,14,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,10:04,16,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,10:44,18,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,11:24,20,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,12:04,22,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,12:44,24,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,13:24,26,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,14:04,28,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,14:44,30,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,15:24,32,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,16:04,34,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,16:44,36,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,17:24,38,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,18:04,40,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,18:44,42,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,19:24,44,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,20:04,46,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,20:44,48,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,21:34,50,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Inbound,上り,,22:24,52,Local,普通,,,Goi,五井
+6,Kofudai,光風台,weekday,Outbound,下り,,06:26,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,06:53,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,07:22,5,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,07:51,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,08:42,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,09:32,11,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,10:12,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,10:52,15,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,11:32,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,12:12,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,12:52,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,13:32,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,14:12,25,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,14:52,27,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,15:32,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,16:12,31,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,16:52,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,17:32,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,18:12,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,18:52,39,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,weekday,Outbound,下り,,19:32,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,20:12,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,20:52,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,21:42,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,22:32,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,weekday,Outbound,下り,,23:16,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,05:40,2A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,06:33,6A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,07:01,8A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,07:30,10A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,08:35,12A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,09:24,14A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,10:04,16A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,10:44,18A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,11:24,20A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,12:04,22A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,12:44,24A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,13:24,26A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,14:04,28A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,14:44,30A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,15:24,32A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,16:04,34A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,16:44,36A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,17:24,38A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,18:04,40A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,18:44,42A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,19:24,44A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,20:04,46A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,20:44,48A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,21:34,50A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Inbound,上り,,22:24,52A,Local,普通,,,Goi,五井
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,06:26,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,07:22,5A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,07:51,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,08:42,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,09:32,11A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,10:12,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,10:52,15A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,11:32,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,12:12,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,12:52,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,13:32,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,14:12,25A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,14:52,27A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,15:32,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,16:12,31A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,16:52,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,17:32,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,18:12,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,18:52,39A,Local,普通,,,Takataki,高滝
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,19:32,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,20:12,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,20:52,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,21:42,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,22:32,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+6,Kofudai,光風台,saturday_holiday,Outbound,下り,,23:16,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Inbound,上り,,05:36,2,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,06:02,4,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,06:29,6,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,06:57,8,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,07:26,10,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,08:31,12,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,09:20,14,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,10:00,16,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,10:40,18,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,11:20,20,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,12:00,22,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,12:40,24,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,13:20,26,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,14:00,28,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,14:40,30,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,15:20,32,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,16:00,34,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,16:40,36,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,17:20,38,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,18:00,40,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,18:40,42,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,19:20,44,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,20:00,46,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,20:40,48,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,21:30,50,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Inbound,上り,,22:20,52,Local,普通,,,Goi,五井
+7,Umatate,馬立,weekday,Outbound,下り,,06:30,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,06:57,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,07:26,5,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,07:54,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,08:45,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,09:35,11,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,10:15,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,10:55,15,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,11:35,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,12:15,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,12:55,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,13:35,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,14:15,25,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,14:55,27,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,15:35,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,16:15,31,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,16:55,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,17:35,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,18:15,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,18:55,39,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,weekday,Outbound,下り,,19:35,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,20:15,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,20:55,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,21:46,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,22:36,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,weekday,Outbound,下り,,23:20,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,05:36,2A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,06:29,6A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,06:57,8A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,07:26,10A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,08:31,12A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,09:20,14A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,10:00,16A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,10:40,18A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,11:20,20A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,12:00,22A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,12:40,24A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,13:20,26A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,14:00,28A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,14:40,30A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,15:20,32A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,16:00,34A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,16:40,36A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,17:20,38A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,18:00,40A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,18:40,42A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,19:20,44A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,20:00,46A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,20:40,48A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,21:30,50A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Inbound,上り,,22:20,52A,Local,普通,,,Goi,五井
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,06:30,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,07:26,5A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,07:54,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,08:45,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,09:35,11A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,10:15,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,10:55,15A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,11:35,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,12:15,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,12:55,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,13:35,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,14:15,25A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,14:55,27A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,15:35,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,16:15,31A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,16:55,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,17:35,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,18:15,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,18:55,39A,Local,普通,,,Takataki,高滝
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,19:35,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,20:15,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,20:55,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,21:46,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,22:36,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+7,Umatate,馬立,saturday_holiday,Outbound,下り,,23:20,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,05:31,2,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,05:57,4,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,06:23,6,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,06:51,8,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,07:20,10,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,08:20,08:26,12,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,09:15,14,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,09:55,16,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,10:30,10:35,18,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,11:15,20,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,11:45,11:55,22,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,12:35,24,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,13:15,26,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,13:55,28,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,14:35,30,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,15:03,15:15,32,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,15:51,15:55,34,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,16:35,36,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,17:09,,640,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,17:15,38,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,17:55,40,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,18:35,42,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,19:15,44,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,19:50,19:55,46,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,20:35,48,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,21:25,50,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Inbound,上り,,22:15,52,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,06:35,,1,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,07:02,,3,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,07:31,07:35,5,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,07:59,,7,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,08:50,,9,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,09:40,09:42,11,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,10:20,,13,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,11:00,11:01,15,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,11:40,,17,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,12:20,,19,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,13:00,,21,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,13:40,,23,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,14:20,14:21,25,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,15:00,15:05,27,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,15:40,,29,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,16:20,16:25,31,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,17:00,,33,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,17:40,,35,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,18:20,,37,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,19:00,19:05,39,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,19:40,,41,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,20:20,,43,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,21:00,,45,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,21:51,,47,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,22:41,,49,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,weekday,Outbound,下り,23:25,,51,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,05:31,2A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,06:23,6A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,06:51,8A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,07:20,10A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,08:20,08:26,12A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,09:15,14A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,09:55,16A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,10:30,10:35,18A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,11:15,20A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,11:45,11:55,22A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,12:35,24A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,13:15,26A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,13:55,28A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,14:35,30A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,15:03,15:15,32A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,15:51,15:55,34A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,16:35,36A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,17:09,,640A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,17:15,38A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,17:55,40A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,18:35,42A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,19:15,44A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,19:50,19:55,46A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,20:35,48A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,21:25,50A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Inbound,上り,,22:15,52A,Local,普通,,,Goi,五井
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,06:35,,1A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,07:31,07:35,5A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,07:59,,7A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,08:50,,9A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,09:40,09:42,11A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,10:20,,13A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,11:00,11:01,15A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,11:40,,17A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,12:20,,19A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,13:00,,21A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,13:40,,23A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,14:20,14:21,25A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,15:00,15:05,27A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,15:40,,29A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,16:20,16:25,31A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,17:00,,33A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,17:40,,35A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,18:20,,37A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,19:00,19:05,39A,Local,普通,,,Takataki,高滝
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,19:40,,41A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,20:20,,43A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,21:00,,45A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,21:51,,47A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,22:41,,49A,Local,普通,,,Kazusa-Ushiku,上総牛久
+8,Kazusa-Ushiku,上総牛久,saturday_holiday,Outbound,下り,23:25,,51A,Local,普通,,,Kazusa-Ushiku,上総牛久
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,08:17,12,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,10:27,18,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,11:42,22,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,15:00,32,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,15:48,34,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,17:06,640,Local,普通,,,Kazusa-Ushiku,上総牛久
+9,Kazusa-Kawama,上総川間,weekday,Inbound,上り,,19:47,46,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,07:39,5,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,09:46,11,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,11:05,15,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,14:25,25,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,15:09,27,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,16:29,31,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,weekday,Outbound,下り,,19:09,39,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,08:17,12A,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,10:27,18A,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,11:42,22A,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,15:00,32A,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,15:48,34A,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,17:06,640A,Local,普通,,,Kazusa-Ushiku,上総牛久
+9,Kazusa-Kawama,上総川間,saturday_holiday,Inbound,上り,,19:47,46A,Local,普通,,,Goi,五井
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,07:39,5A,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,09:46,11A,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,11:05,15A,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,14:25,25A,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,15:09,27A,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,16:29,31A,Local,普通,,,Takataki,高滝
+9,Kazusa-Kawama,上総川間,saturday_holiday,Outbound,下り,,19:09,39A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,08:14,12,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,10:24,18,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,11:39,22,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,14:57,32,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,15:45,34,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,17:03,640,Local,普通,,,Kazusa-Ushiku,上総牛久
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Inbound,上り,,19:44,46,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,07:42,5,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,09:49,11,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,11:08,15,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,14:28,25,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,15:12,27,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,16:32,31,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,weekday,Outbound,下り,,19:12,39,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,08:14,12A,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,10:24,18A,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,11:39,22A,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,14:57,32A,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,15:45,34A,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,17:03,640A,Local,普通,,,Kazusa-Ushiku,上総牛久
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Inbound,上り,,19:44,46A,Local,普通,,,Goi,五井
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,07:42,5A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,09:49,11A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,11:08,15A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,14:28,25A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,15:12,27A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,16:32,31A,Local,普通,,,Takataki,高滝
+10,Kazusa-Tsurumai,上総鶴舞,saturday_holiday,Outbound,下り,,19:12,39A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,08:11,12,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,10:20,18,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,11:36,22,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,14:54,32,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,15:41,34,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,16:59,640,Local,普通,,,Kazusa-Ushiku,上総牛久
+11,Kazusa-Kubo,上総久保,weekday,Inbound,上り,,19:40,46,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,07:45,5,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,09:52,11,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,11:11,15,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,14:31,25,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,15:15,27,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,16:35,31,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,weekday,Outbound,下り,,19:15,39,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,08:11,12A,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,10:20,18A,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,11:36,22A,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,14:54,32A,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,15:41,34A,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,16:59,640A,Local,普通,,,Kazusa-Ushiku,上総牛久
+11,Kazusa-Kubo,上総久保,saturday_holiday,Inbound,上り,,19:40,46A,Local,普通,,,Goi,五井
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,07:45,5A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,09:52,11A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,11:11,15A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,14:31,25A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,15:15,27A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,16:35,31A,Local,普通,,,Takataki,高滝
+11,Kazusa-Kubo,上総久保,saturday_holiday,Outbound,下り,,19:15,39A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Inbound,上り,08:00,,12,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,weekday,Inbound,上り,,08:07,12,Local,普通,,,Goi,五井
+12,Takataki,高滝,weekday,Inbound,上り,,10:17,18,Local,普通,,,Goi,五井
+12,Takataki,高滝,weekday,Inbound,上り,11:07,,22,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,weekday,Inbound,上り,,11:32,22,Local,普通,,,Goi,五井
+12,Takataki,高滝,weekday,Inbound,上り,14:35,,32,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,weekday,Inbound,上り,,14:50,32,Local,普通,,,Goi,五井
+12,Takataki,高滝,weekday,Inbound,上り,15:28,,34,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,weekday,Inbound,上り,,15:38,34,Local,普通,,,Goi,五井
+12,Takataki,高滝,weekday,Inbound,上り,16:45,,40,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,weekday,Inbound,上り,,16:56,640,Local,普通,,,Kazusa-Ushiku,上総牛久
+12,Takataki,高滝,weekday,Inbound,上り,,19:37,46,Local,普通,,,Goi,五井
+12,Takataki,高滝,weekday,Outbound,下り,07:48,,5,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Outbound,下り,09:55,,11,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Outbound,下り,,10:05,11,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,weekday,Outbound,下り,11:14,,15,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Outbound,下り,,11:23,15,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,weekday,Outbound,下り,14:34,,25,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Outbound,下り,,14:41,25,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,weekday,Outbound,下り,15:18,,27,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Outbound,下り,,15:35,27,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,weekday,Outbound,下り,16:38,,31,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,weekday,Outbound,下り,,16:45,31,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,weekday,Outbound,下り,19:18,,39,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,08:07,12A,Local,普通,,,Goi,五井
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,10:17,18A,Local,普通,,,Goi,五井
+12,Takataki,高滝,saturday_holiday,Inbound,上り,11:07,,22A,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,11:32,22A,Local,普通,,,Goi,五井
+12,Takataki,高滝,saturday_holiday,Inbound,上り,14:35,,32A,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,14:50,32A,Local,普通,,,Goi,五井
+12,Takataki,高滝,saturday_holiday,Inbound,上り,15:28,,34A,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,15:38,34A,Local,普通,,,Goi,五井
+12,Takataki,高滝,saturday_holiday,Inbound,上り,16:45,,40A,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,16:56,640A,Local,普通,,,Kazusa-Ushiku,上総牛久
+12,Takataki,高滝,saturday_holiday,Inbound,上り,19:00,,46A,Bus Substitution,バス代行運転,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Inbound,上り,,19:37,46A,Local,普通,,,Goi,五井
+12,Takataki,高滝,saturday_holiday,Outbound,下り,07:48,,5A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Outbound,下り,09:55,,11A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Outbound,下り,,10:05,11A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,saturday_holiday,Outbound,下り,11:14,,15A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Outbound,下り,,11:23,15A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,saturday_holiday,Outbound,下り,14:34,,25A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Outbound,下り,,14:41,25A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,saturday_holiday,Outbound,下り,15:18,,27A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Outbound,下り,,15:35,27A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,saturday_holiday,Outbound,下り,16:38,,31A,Local,普通,,,Takataki,高滝
+12,Takataki,高滝,saturday_holiday,Outbound,下り,,16:45,31A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+12,Takataki,高滝,saturday_holiday,Outbound,下り,19:18,,39A,Local,普通,,,Takataki,高滝
+13,Satomi,里見,weekday,Inbound,上り,,07:55,12,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,weekday,Inbound,上り,,11:02,22,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,weekday,Inbound,上り,,14:30,32,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,weekday,Inbound,上り,,15:23,34,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,weekday,Inbound,上り,,16:40,40,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,weekday,Outbound,下り,,10:10,11,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,weekday,Outbound,下り,11:28,11:38,15,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,weekday,Outbound,下り,,14:46,25,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,weekday,Outbound,下り,,15:40,27,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,weekday,Outbound,下り,,16:50,31,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,saturday_holiday,Inbound,上り,,11:02,22A,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,saturday_holiday,Inbound,上り,,14:30,32A,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,saturday_holiday,Inbound,上り,,15:23,34A,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,saturday_holiday,Inbound,上り,,16:40,40A,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,saturday_holiday,Inbound,上り,,18:55,46A,Bus Substitution,バス代行運転,,,Takataki,高滝
+13,Satomi,里見,saturday_holiday,Outbound,下り,,10:10,11A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,saturday_holiday,Outbound,下り,11:28,11:38,15A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,saturday_holiday,Outbound,下り,,14:46,25A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,saturday_holiday,Outbound,下り,,15:40,27A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+13,Satomi,里見,saturday_holiday,Outbound,下り,,16:50,31A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,weekday,Inbound,上り,,07:51,12,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,weekday,Inbound,上り,,10:58,22,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,weekday,Inbound,上り,,14:26,32,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,weekday,Inbound,上り,,16:36,40,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,weekday,Outbound,下り,,10:14,11,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,weekday,Outbound,下り,,11:42,15,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,weekday,Outbound,下り,,14:50,25,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,weekday,Outbound,下り,,15:44,27,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,weekday,Outbound,下り,,16:54,31,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,saturday_holiday,Inbound,上り,,10:58,22A,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,saturday_holiday,Inbound,上り,,14:26,32A,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,saturday_holiday,Inbound,上り,,15:19,34A,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,saturday_holiday,Inbound,上り,,16:36,40A,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,saturday_holiday,Inbound,上り,,18:51,46A,Bus Substitution,バス代行運転,,,Takataki,高滝
+14,Itabu,飯給,saturday_holiday,Outbound,下り,,10:14,11A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,saturday_holiday,Outbound,下り,,11:42,15A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,saturday_holiday,Outbound,下り,,15:44,27A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+14,Itabu,飯給,saturday_holiday,Outbound,下り,,16:54,31A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,weekday,Inbound,上り,,07:45,12,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,weekday,Inbound,上り,,10:52,22,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,weekday,Inbound,上り,,14:20,32,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,weekday,Inbound,上り,,16:30,40,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,weekday,Outbound,下り,,10:20,11,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,weekday,Outbound,下り,,11:48,15,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,weekday,Outbound,下り,,14:56,25,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,weekday,Outbound,下り,,15:50,27,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,weekday,Outbound,下り,,17:00,31,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,saturday_holiday,Inbound,上り,,10:52,22A,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,saturday_holiday,Inbound,上り,,14:20,32A,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,saturday_holiday,Inbound,上り,,15:13,34A,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,saturday_holiday,Inbound,上り,,16:30,40A,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,saturday_holiday,Inbound,上り,,18:45,46A,Bus Substitution,バス代行運転,,,Takataki,高滝
+15,Tsukizaki,月崎,saturday_holiday,Outbound,下り,,10:20,11A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,saturday_holiday,Outbound,下り,,11:48,15A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,saturday_holiday,Outbound,下り,,15:50,27A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+15,Tsukizaki,月崎,saturday_holiday,Outbound,下り,,17:00,31A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,weekday,Inbound,上り,,07:39,12,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,weekday,Inbound,上り,,10:46,22,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,weekday,Inbound,上り,,14:14,32,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,weekday,Inbound,上り,,16:24,40,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,weekday,Outbound,下り,,10:26,11,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,weekday,Outbound,下り,,11:54,15,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,weekday,Outbound,下り,,15:02,25,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,weekday,Outbound,下り,,15:56,27,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,weekday,Outbound,下り,,17:06,31,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Inbound,上り,,10:46,22A,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Inbound,上り,,14:14,32A,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Inbound,上り,,15:07,34A,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Inbound,上り,,16:24,40A,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Inbound,上り,,18:39,46A,Bus Substitution,バス代行運転,,,Takataki,高滝
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Outbound,下り,,10:26,11A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Outbound,下り,,11:54,15A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Outbound,下り,,15:56,27A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+16,Kazusa-Okubo,上総大久保,saturday_holiday,Outbound,下り,,17:06,31A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,weekday,Inbound,上り,,07:37,12,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,weekday,Inbound,上り,,10:44,22,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,weekday,Inbound,上り,,14:12,32,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,weekday,Inbound,上り,,15:10,34,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,weekday,Inbound,上り,,16:22,40,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,weekday,Outbound,下り,10:29,,11,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,weekday,Outbound,下り,11:57,,15,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,weekday,Outbound,下り,15:05,,25,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,weekday,Outbound,下り,15:59,,27,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,weekday,Outbound,下り,17:09,,31,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,saturday_holiday,Inbound,上り,,10:44,22A,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,saturday_holiday,Inbound,上り,,14:12,32A,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,saturday_holiday,Inbound,上り,,15:05,34A,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,saturday_holiday,Inbound,上り,,16:22,40A,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,saturday_holiday,Inbound,上り,,18:37,46A,Bus Substitution,バス代行運転,,,Takataki,高滝
+17,Yorokeikoku,養老渓谷,saturday_holiday,Outbound,下り,10:29,,11A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,saturday_holiday,Outbound,下り,11:57,,15A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,saturday_holiday,Outbound,下り,15:00,,25A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,saturday_holiday,Outbound,下り,15:59,,27A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷
+17,Yorokeikoku,養老渓谷,saturday_holiday,Outbound,下り,17:09,,31A,Bus Substitution,バス代行運転,,,Yorokeikoku,養老渓谷

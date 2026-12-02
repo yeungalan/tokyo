@@ -18,6 +18,12 @@ This repo lists train lines and stations in the Greater Tokyo area (Tokyo, Kanag
     - Other cable cars and the Chuo Shinkansen planned stations: coordinates stated on Japanese Wikipedia.
     - Shinkansen, cable car, Disney Resort Line and planned-line station lists were added by hand.
   - Approximate coordinates are labelled in `notes`. Three planned Blue Line extension stations have no published site, so they have no coordinates.
+- `timetables/`: station timetables, one CSV per line, built from Mini Tokyo 3D's train timetables (`https://minitokyo3d.com/data/timetable-*.json.gz`, fetched 2026-12-02). Mini Tokyo 3D compiles these from the Public Transportation Open Data Center (ODPT) and operators' published timetables.
+  - `timetables/index.csv`: one row per line in `tokyo_train_lines.csv`, with the file name, station and row counts, day types covered and a `note` for gaps. Lines with no data in the source (Shinkansen, cable cars, Disney Resort Line, planned lines) have an empty `file`.
+  - Per-line columns: `station_seq, station_name_en, station_name_ja, day_type, direction_en, direction_ja, arrival, departure, train_number, train_type_en, train_type_ja, train_name_en, train_name_ja, destination_en, destination_ja`
+  - One row per train per station. `departure` is blank where the train terminates; `arrival` is blank where the source gives only a departure. Times are `HH:MM`; times before 03:00 belong to the previous service day.
+  - `day_type` is one of `weekday`, `saturday_holiday`, `saturday`, `sunday_holiday` (the Arakawa Line has separate Saturday and Sunday/holiday timetables).
+  - `station_seq` and station names match `tokyo_train_stations.csv` for that line.
 - Separate multiple values inside a field with `; ` and avoid commas, so both files stay valid CSV without quoting.
 
 ## Workflow: push every change straight to prod

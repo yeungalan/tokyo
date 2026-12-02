@@ -1,0 +1,1635 @@
+station_seq,station_name_en,station_name_ja,day_type,direction_en,direction_ja,arrival,departure,train_number,train_type_en,train_type_ja,train_name_en,train_name_ja,destination_en,destination_ja
+1,Ueno,上野,weekday,Inbound,上り,06:16,06:17,1821E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,06:19,06:20,1521E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,06:27,06:29,1120M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,06:36,06:38,1523E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,06:45,06:47,1823E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,06:53,06:54,1825E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,06:59,07:02,1525E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,07:06,07:07,52M,Limited Express,特急,Tokiwa 52,ときわ 52号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,07:11,07:12,1827E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,07:21,07:22,1527E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,07:23,07:24,1124M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,07:27,07:29,1829E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,07:29,07:31,54M,Limited Express,特急,Tokiwa 54,ときわ 54号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,07:34,07:35,1529E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,07:36,07:38,656H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,07:40,07:41,1831E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,07:45,07:46,1531E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,07:50,07:51,1128M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,07:53,07:54,1833E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,07:57,07:58,752H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:00,08:01,1533E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,08:01,08:03,56M,Limited Express,特急,Tokiwa 56,ときわ 56号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:04,08:06,1835E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,08:05,08:08,770H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:10,08:12,1535E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,08:13,08:14,1132M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:16,08:17,1837E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,08:17,08:20,730H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:21,08:22,1537E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,08:24,08:25,754H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:29,08:30,1839E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,08:29,08:32,1136M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,,08:36,2M,Limited Express,特急,Hitachi 2,ひたち 2号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:36,08:39,1539E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:42,08:43,1841E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,08:44,08:45,1140M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:47,08:48,1843E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,08:54,08:55,1541E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,08:58,08:59,1543E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,09:03,09:04,1845E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,09:05,09:07,58M,Limited Express,特急,Tokiwa 58,ときわ 58号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,09:08,09:09,1545E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,09:12,09:14,1144M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,09:16,09:17,1847E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,09:23,09:24,1547E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,09:28,09:29,1146M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,,09:33,4M,Limited Express,特急,Hitachi 4,ひたち 4号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,09:32,09:36,1849E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,09:37,09:39,1549E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,09:47,09:48,1851E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,09:49,09:51,1148M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,09:53,09:54,1551E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,09:57,09:59,3150M,Special Rapid,特別快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,10:02,10:03,1853E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,10:06,10:08,60M,Limited Express,特急,Tokiwa 60,ときわ 60号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,10:11,10:12,1855E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,10:15,10:17,1152M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,10:20,10:21,1553E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,10:30,1555E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,10:37,6M,Limited Express,特急,Hitachi 6,ひたち 6号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,10:39,10:41,1857E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,10:42,10:44,1154M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,10:50,10:51,1557E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,10:58,10:59,3156M,Special Rapid,特別快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,11:01,11:02,1859E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,11:06,11:08,62M,Limited Express,特急,Tokiwa 62,ときわ 62号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,11:09,11:11,1559E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,11:18,11:21,1861E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,11:21,11:24,1160M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,11:29,11:31,1561E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,11:37,8M,Limited Express,特急,Hitachi 8,ひたち 8号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,11:39,11:41,1863E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,11:41,11:44,1162M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,11:49,11:51,1563E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,11:59,12:00,1865E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,12:00,12:02,1164M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,12:06,12:08,64M,Limited Express,特急,Tokiwa 64,ときわ 64号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,12:09,12:11,1565E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,12:19,12:21,1867E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,12:21,12:24,1166M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,12:29,12:31,1567E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,12:37,10M,Limited Express,特急,Hitachi 10,ひたち 10号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,12:40,12:41,1869E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,12:41,12:44,1168M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,12:50,12:51,1569E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,12:59,13:01,1871E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,13:00,13:03,1170M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,13:07,13:09,66M,Limited Express,特急,Tokiwa 66,ときわ 66号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,13:09,13:11,1571E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,13:19,13:21,1873E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,13:21,13:24,1172M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,13:29,13:31,1573E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,13:37,12M,Limited Express,特急,Hitachi 12,ひたち 12号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,13:39,13:41,1875E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,13:41,13:44,1174M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,13:49,13:51,1575E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,13:59,14:01,1877E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,14:00,14:03,1176M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,14:07,14:09,68M,Limited Express,特急,Tokiwa 68,ときわ 68号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,14:09,14:11,1577E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,14:20,14:21,1879E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,14:21,14:24,1178M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,14:29,14:31,1579E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,14:37,14M,Limited Express,特急,Hitachi 14,ひたち 14号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,14:39,14:41,1881E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,14:41,14:44,1180M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,14:49,14:51,1581E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,14:59,15:00,1883E,Local,普通,,,Ito,伊東
+1,Ueno,上野,weekday,Inbound,上り,15:00,15:03,1182M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,15:07,15:09,70M,Limited Express,特急,Tokiwa 70,ときわ 70号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,15:09,15:11,1583E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,15:19,15:21,1885E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,15:21,15:24,1184M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,15:30,15:31,1585E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,,15:37,16M,Limited Express,特急,Hitachi 16,ひたち 16号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,15:40,15:41,1887E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,15:41,15:44,1186M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,15:48,15:51,1587E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,15:59,16:00,1889E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,16:00,16:03,1188M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,16:07,16:09,72M,Limited Express,特急,Tokiwa 72,ときわ 72号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,16:10,16:12,1589E,Local,普通,,,Ito,伊東
+1,Ueno,上野,weekday,Inbound,上り,16:19,16:21,1891E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,16:22,16:24,1190M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,16:29,16:31,1591E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,,16:38,18M,Limited Express,特急,Hitachi 18,ひたち 18号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,16:40,16:42,1893E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,16:51,16:52,1593E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,16:52,16:54,1192M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,16:59,17:01,1895E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,17:01,17:04,1642H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,17:07,17:08,74M,Limited Express,特急,Tokiwa 74,ときわ 74号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,17:08,17:11,1897E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,17:15,17:18,1595E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,17:18,17:20,1196M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,,17:24,1597E,Local,普通,,,Ito,伊東
+1,Ueno,上野,weekday,Inbound,上り,17:26,17:29,1660H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,17:31,17:33,1899E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,,17:38,20M,Limited Express,特急,Hitachi 20,ひたち 20号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,17:37,17:41,1599E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,17:44,17:47,1921E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,17:51,17:52,1220M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,17:51,17:54,1621E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,17:58,18:01,1623E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,18:04,18:05,1923E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,18:06,18:08,76M,Limited Express,特急,Tokiwa 76,ときわ 76号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,,18:10,1625E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,18:12,18:14,1627E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,18:19,18:21,1925E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,18:25,18:29,1629E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,18:29,18:32,1224M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,18:32,18:34,1927E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,,18:39,22M,Limited Express,特急,Hitachi 22,ひたち 22号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,18:38,18:41,1631E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,18:47,18:49,1929E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,,18:54,1633E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,18:58,18:59,1228M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,18:59,19:03,1635E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,19:06,19:08,78M,Limited Express,特急,Tokiwa 78,ときわ 78号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,19:07,19:10,1931E,Local,普通,,,Numazu,沼津
+1,Ueno,上野,weekday,Inbound,上り,19:12,19:13,1890H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,19:14,19:17,1637E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,,19:25,1639E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,19:26,19:29,1232M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,19:33,19:34,1933E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,,19:38,24M,Limited Express,特急,Hitachi 24,ひたち 24号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,19:37,19:40,1641E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,19:42,19:43,1982H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,19:46,19:47,1643E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,19:51,19:52,1988H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,19:53,19:54,1935E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,19:59,20:01,1236M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,20:04,20:05,1645E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,20:08,20:10,80M,Limited Express,特急,Tokiwa 80,ときわ 80号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,20:15,20:16,1937E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,20:21,20:22,1986H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,20:24,20:25,1647E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,20:28,20:29,1240M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,20:33,20:34,1939E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,,20:37,26M,Limited Express,特急,Hitachi 26,ひたち 26号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,20:45,20:47,1649E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,20:49,20:50,1242M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,20:53,20:54,1941E,Local,普通,,,Ito,伊東
+1,Ueno,上野,weekday,Inbound,上り,21:00,21:01,2094H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,21:03,21:04,1651E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,21:06,21:08,82M,Limited Express,特急,Tokiwa 82,ときわ 82号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,21:12,21:13,1943E,Local,普通,,,Numazu,沼津
+1,Ueno,上野,weekday,Inbound,上り,21:15,21:17,2080H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,21:23,21:24,1653E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,21:25,21:29,1246M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,21:35,21:36,1945E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,,21:39,28M,Limited Express,特急,Hitachi 28,ひたち 28号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,21:43,21:45,1655E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,21:53,21:54,1947E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,21:56,21:59,2142H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,22:03,22:05,1949E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,22:06,22:08,84M,Limited Express,特急,Tokiwa 84,ときわ 84号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,22:11,22:12,1250M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,22:18,22:19,1657E,Local,普通,,,Numazu,沼津
+1,Ueno,上野,weekday,Inbound,上り,22:22,22:24,1951E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,weekday,Inbound,上り,22:30,22:31,1252M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,22:32,22:34,1659E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,weekday,Inbound,上り,,22:39,30M,Limited Express,特急,Hitachi 30,ひたち 30号,Shinagawa,品川
+1,Ueno,上野,weekday,Inbound,上り,22:42,22:45,1953E,Local,普通,,,Atami,熱海
+1,Ueno,上野,weekday,Inbound,上り,22:52,22:54,1661E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,weekday,Inbound,上り,23:05,23:06,1955E,Local,普通,,,Tokyo,東京
+1,Ueno,上野,weekday,Inbound,上り,23:07,23:09,86M,Limited Express,特急,Tokiwa 86,ときわ 86号,Shinagawa,品川
+1,Ueno,上野,weekday,Outbound,下り,05:58,06:00,1820E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,06:25,06:26,1822E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,06:35,06:36,1520E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,06:46,06:48,3620E,Rapid,快速,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,06:48,06:49,1129M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,06:53,06:55,1824E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,06:58,,1M,Limited Express,特急,Hitachi 1,ひたち 1号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,07:13,07:16,1524E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,07:23,07:24,1826E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,07:28,07:30,51M,Limited Express,特急,Tokiwa 51,ときわ 51号,Takahagi,高萩
+1,Ueno,上野,weekday,Outbound,下り,07:35,07:37,1526E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,07:38,07:41,1135M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,07:42,07:46,3622E,Rapid,快速,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,07:48,07:49,1828E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,07:53,07:55,1528E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,07:55,08:00,1830E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,07:58,08:00,3M,Limited Express,特急,Hitachi 3,ひたち 3号,Sendai,仙台
+1,Ueno,上野,weekday,Outbound,下り,08:01,,1532E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:10,,1832E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:07,08:10,1534E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,08:14,08:15,1834E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,08:19,,1536E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:22,08:23,1538E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,08:26,,1540E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:29,08:30,53M,Limited Express,特急,Tokiwa 53,ときわ 53号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,08:31,08:32,3920E,Rapid,快速,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,08:36,08:37,1542E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,08:39,,1544E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:41,08:42,1836E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,08:45,08:46,1546E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,08:50,,1548E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:53,08:54,1550E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,08:56,,1552E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,08:59,,5M,Limited Express,特急,Hitachi 5,ひたち 5号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,09:01,09:02,1838E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,09:05,,1554E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,09:07,09:08,1556E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,09:12,09:15,1840E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,09:18,,1560E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,09:16,09:18,1558E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,09:23,09:25,1147M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,09:26,09:28,3922E,Rapid,快速,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,09:29,09:30,55M,Limited Express,特急,Tokiwa 55,ときわ 55号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,09:33,,1562E,Local,普通,,,Ueno,上野
+1,Ueno,上野,weekday,Outbound,下り,09:35,09:36,1564E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,09:44,09:45,1842E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,09:50,09:52,1566E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,09:53,09:54,1149M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,09:55,09:56,1844E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,09:58,,7M,Limited Express,特急,Hitachi 7,ひたち 7号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,10:04,10:06,1568E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,10:06,10:07,1151M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,10:14,10:15,1846E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,10:24,10:25,1572E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,10:28,10:30,57M,Limited Express,特急,Tokiwa 57,ときわ 57号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,10:31,10:33,1153M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,10:34,10:36,1574E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,10:44,10:45,1848E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,10:50,10:51,1155M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,10:54,10:55,1576E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,10:58,,9M,Limited Express,特急,Hitachi 9,ひたち 9号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,11:04,11:05,1850E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,11:10,11:12,1157M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,11:14,11:16,1578E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,11:24,11:25,1852E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,11:28,11:30,59M,Limited Express,特急,Tokiwa 59,ときわ 59号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,11:31,11:32,1159M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,11:34,11:35,1580E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,11:44,11:45,1854E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,11:50,11:52,1161M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,11:54,11:55,1582E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,11:58,,11M,Limited Express,特急,Hitachi 11,ひたち 11号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,12:04,12:05,1856E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,12:10,12:12,1163M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,12:14,12:15,1584E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,12:24,12:27,1858E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,12:28,12:30,61M,Limited Express,特急,Tokiwa 61,ときわ 61号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,12:31,12:32,1165M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,12:34,12:35,1586E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,12:44,12:45,1860E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,12:50,12:52,1167M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,12:54,12:55,1588E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,12:58,,13M,Limited Express,特急,Hitachi 13,ひたち 13号,Sendai,仙台
+1,Ueno,上野,weekday,Outbound,下り,13:04,13:05,1862E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,13:10,13:12,1169M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,13:13,13:16,1590E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,13:24,13:27,1864E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,13:28,13:30,63M,Limited Express,特急,Tokiwa 63,ときわ 63号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,13:31,13:32,1171M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,13:34,13:35,1592E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,13:44,13:45,1866E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,13:50,13:52,1173M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,13:54,13:55,1594E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,13:58,,15M,Limited Express,特急,Hitachi 15,ひたち 15号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,14:04,14:05,1868E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,14:10,14:12,1175M,Local,普通,,,Mito,水戸
+1,Ueno,上野,weekday,Outbound,下り,14:13,14:17,1596E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,14:24,14:27,1870E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,14:28,14:30,65M,Limited Express,特急,Tokiwa 65,ときわ 65号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,14:31,14:32,1177M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,14:34,14:35,1598E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,14:44,14:45,1872E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,14:50,14:52,1179M,Local,普通,,,Mito,水戸
+1,Ueno,上野,weekday,Outbound,下り,14:54,14:55,1620E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,14:58,,17M,Limited Express,特急,Hitachi 17,ひたち 17号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,15:04,15:05,1874E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,15:10,15:11,3181M,Special Rapid,特別快速,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,15:14,15:15,1622E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,15:24,15:25,1876E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,15:28,15:30,67M,Limited Express,特急,Tokiwa 67,ときわ 67号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,15:31,15:32,1185M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,15:34,15:35,1624E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,15:44,15:45,1878E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,15:50,15:51,1187M,Local,普通,,,Takahagi,高萩
+1,Ueno,上野,weekday,Outbound,下り,15:54,15:55,1626E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,15:58,,19M,Limited Express,特急,Hitachi 19,ひたち 19号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,16:04,16:05,1880E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,16:10,16:11,3189M,Special Rapid,特別快速,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,16:14,16:15,1628E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,16:24,16:25,1882E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,16:28,16:30,69M,Limited Express,特急,Tokiwa 69,ときわ 69号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,16:31,16:32,1193M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,16:34,16:35,1630E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,16:44,16:45,1884E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,16:49,16:51,1195M,Local,普通,,,Takahagi,高萩
+1,Ueno,上野,weekday,Outbound,下り,16:54,16:55,1632E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,16:58,,21M,Limited Express,特急,Hitachi 21,ひたち 21号,Sendai,仙台
+1,Ueno,上野,weekday,Outbound,下り,17:04,17:05,1886E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,17:11,17:12,1197M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,17:13,17:16,1634E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,17:21,17:22,1791H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,17:24,17:25,1888E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,17:28,17:30,71M,Limited Express,特急,Tokiwa 71,ときわ 71号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,17:34,17:35,1636E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,17:37,17:38,1199M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,17:43,17:44,1890E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,17:45,17:46,1743H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,17:48,17:50,1638E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,17:56,17:57,1640E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,17:58,,23M,Limited Express,特急,Hitachi 23,ひたち 23号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,18:05,18:07,1223M,Local,普通,,,Mito,水戸
+1,Ueno,上野,weekday,Outbound,下り,18:08,18:09,1892E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,18:12,18:13,1642E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,18:19,18:22,1894E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,18:23,18:25,1861H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,weekday,Outbound,下り,18:26,18:27,1644E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,18:29,18:30,73M,Limited Express,特急,Tokiwa 73,ときわ 73号,Takahagi,高萩
+1,Ueno,上野,weekday,Outbound,下り,18:36,18:38,1896E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,18:39,18:40,1227M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,18:46,18:48,1646E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,18:49,18:50,1893H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,weekday,Outbound,下り,18:51,18:52,1898E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,18:58,,25M,Limited Express,特急,Hitachi 25,ひたち 25号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,19:03,19:05,1648E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,19:09,19:10,1231M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,19:13,19:14,1920E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,19:19,19:21,1650E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,19:24,19:26,1995H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,19:29,19:30,75M,Limited Express,特急,Tokiwa 75,ときわ 75号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,19:33,19:34,1922E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,19:36,19:37,1652E,Local,普通,,,Koga,古河
+1,Ueno,上野,weekday,Outbound,下り,19:41,19:42,1235M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,19:44,19:47,1924E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,19:48,19:49,1991H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,weekday,Outbound,下り,19:51,19:52,1654E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,19:58,,27M,Limited Express,特急,Hitachi 27,ひたち 27号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,20:02,20:03,1926E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,20:10,20:11,1656E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,20:08,20:11,1239M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,20:18,20:19,2083H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,20:22,20:24,1928E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,20:26,20:27,1658E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,20:29,20:30,77M,Limited Express,特急,Tokiwa 77,ときわ 77号,Takahagi,高萩
+1,Ueno,上野,weekday,Outbound,下り,20:34,20:36,1660E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,20:40,20:41,1243M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,20:43,20:44,1930E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,20:47,20:48,2089H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,weekday,Outbound,下り,20:53,20:54,1662E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,20:59,,29M,Limited Express,特急,Hitachi 29,ひたち 29号,Iwaki,いわき
+1,Ueno,上野,weekday,Outbound,下り,21:04,21:07,1932E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,21:11,21:14,1247M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,21:16,21:19,1664E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,21:22,21:24,2187H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,21:25,21:26,1934E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,21:29,21:30,79M,Limited Express,特急,Tokiwa 79,ときわ 79号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,21:35,21:36,1666E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,21:43,21:44,1936E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,21:42,21:44,2195H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,21:50,21:51,1668E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,21:53,21:54,1251M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,21:58,22:00,81M,Limited Express,特急,Tokiwa 81,ときわ 81号,Takahagi,高萩
+1,Ueno,上野,weekday,Outbound,下り,22:06,22:08,1938E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,22:09,22:11,1253M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,22:15,22:19,1940E,Local,普通,,,Maebashi,前橋
+1,Ueno,上野,weekday,Outbound,下り,22:21,22:22,2281H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,weekday,Outbound,下り,22:25,22:27,1670E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,weekday,Outbound,下り,22:28,22:30,83M,Limited Express,特急,Tokiwa 83,ときわ 83号,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,22:35,22:36,1942E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,22:41,22:42,2243H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,weekday,Outbound,下り,22:45,22:46,1672E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,22:50,22:52,1257M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,22:53,22:54,1944E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,weekday,Outbound,下り,22:58,23:00,85M,Limited Express,特急,Tokiwa 85,ときわ 85号,Katsuta,勝田
+1,Ueno,上野,weekday,Outbound,下り,23:10,23:12,1259M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,weekday,Outbound,下り,23:13,23:14,1674E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,weekday,Outbound,下り,23:24,23:25,1946E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,weekday,Outbound,下り,23:36,23:38,1676E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:16,06:17,1821E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:19,06:20,1521E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:27,06:29,1120M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:37,06:38,1523E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:45,06:47,1823E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:53,06:54,1825E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,06:59,07:02,1525E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:06,07:07,52M,Limited Express,特急,Tokiwa 52,ときわ 52号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:12,07:13,1827E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:19,07:21,1527E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:23,07:24,1124M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:26,07:29,1829E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:28,07:31,54M,Limited Express,特急,Tokiwa 54,ときわ 54号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:34,07:35,1529E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:38,07:40,1831E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:46,07:47,1833E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:53,07:54,752H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:56,07:58,1531E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,07:58,08:01,56M,Limited Express,特急,Tokiwa 56,ときわ 56号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:02,08:05,1835E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:08,08:09,1533E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:10,08:12,1134M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:14,08:15,1837E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:20,08:21,1535E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:22,08:25,754H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:28,08:30,1839E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,08:34,2M,Limited Express,特急,Hitachi 2,ひたち 2号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:39,08:40,1841E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:40,08:43,1138M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:46,08:47,1537E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:53,08:54,1843E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,08:56,08:59,1140M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:01,09:04,1539E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:05,09:06,58M,Limited Express,特急,Tokiwa 58,ときわ 58号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:07,09:09,1845E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:10,09:11,1142M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:11,09:14,1541E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:17,09:18,1847E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:21,09:22,1543E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:24,09:25,1144M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:30,09:31,1545E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,09:34,4M,Limited Express,特急,Hitachi 4,ひたち 4号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:37,09:38,1146M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:37,09:41,1849E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:43,09:47,1851E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:50,09:51,1148M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:53,09:54,1547E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:57,09:59,3150M,Special Rapid,特別快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,09:59,10:01,1853E,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:05,10:07,60M,Limited Express,特急,Tokiwa 60,ときわ 60号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:08,10:12,1855E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:21,10:22,1152M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:21,10:24,1549E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:32,10:33,1551E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,10:37,6M,Limited Express,特急,Hitachi 6,ひたち 6号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:40,10:42,1857E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:43,10:45,1154M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:50,10:51,1553E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:58,10:59,3156M,Special Rapid,特別快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,10:59,11:01,1859E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:06,11:08,62M,Limited Express,特急,Tokiwa 62,ときわ 62号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:08,11:11,1555E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:19,11:21,1861E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:21,11:24,1160M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:29,11:31,1557E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,11:37,8M,Limited Express,特急,Hitachi 8,ひたち 8号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:39,11:41,1863E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:41,11:44,1162M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:49,11:51,1559E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,11:59,12:00,1865E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:00,12:02,1164M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:06,12:08,64M,Limited Express,特急,Tokiwa 64,ときわ 64号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:09,12:11,1561E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:19,12:21,1867E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:21,12:24,1166M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:29,12:31,1563E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,12:37,10M,Limited Express,特急,Hitachi 10,ひたち 10号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:39,12:41,1869E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:41,12:44,1168M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:50,12:51,1565E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,12:59,13:01,1871E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:00,13:03,1170M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:07,13:09,66M,Limited Express,特急,Tokiwa 66,ときわ 66号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:09,13:11,1567E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:20,13:21,1873E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:21,13:24,1172M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:29,13:31,1569E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,13:37,12M,Limited Express,特急,Hitachi 12,ひたち 12号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:39,13:41,1875E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:41,13:44,1174M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:49,13:51,1571E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,13:59,14:01,1877E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:00,14:03,1176M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:07,14:09,68M,Limited Express,特急,Tokiwa 68,ときわ 68号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:09,14:11,1573E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:19,14:21,1879E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:21,14:24,1178M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:29,14:31,1575E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,,14:37,14M,Limited Express,特急,Hitachi 14,ひたち 14号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:43,14:44,1881E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:41,14:44,1180M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:49,14:51,1577E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,14:59,15:00,1883E,Local,普通,,,Ito,伊東
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:00,15:03,1182M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:07,15:09,70M,Limited Express,特急,Tokiwa 70,ときわ 70号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:09,15:11,1579E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:19,15:21,1885E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:21,15:24,1184M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:30,15:31,1581E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,,15:37,16M,Limited Express,特急,Hitachi 16,ひたち 16号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:40,15:41,1887E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:41,15:44,1186M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:48,15:51,1583E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,15:59,16:00,1889E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:00,16:03,1188M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:07,16:09,72M,Limited Express,特急,Tokiwa 72,ときわ 72号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:10,16:12,1585E,Local,普通,,,Ito,伊東
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:19,16:21,1891E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:22,16:23,1190M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:29,16:31,1587E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,,16:38,18M,Limited Express,特急,Hitachi 18,ひたち 18号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:42,16:43,1893E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:46,16:47,1192M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:50,16:51,1589E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,16:59,17:01,1895E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:07,17:08,74M,Limited Express,特急,Tokiwa 74,ときわ 74号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:08,17:11,1897E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:12,17:14,1680H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:13,17:17,1591E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:17,17:20,1196M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:21,17:23,1593E,Local,普通,,,Ito,伊東
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:32,17:33,1899E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,,17:38,20M,Limited Express,特急,Hitachi 20,ひたち 20号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:37,17:41,1595E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:44,17:46,1921E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:50,17:52,1597E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:52,17:54,1220M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,17:58,17:59,1599E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:00,18:02,1788H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:02,18:04,1923E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:06,18:08,76M,Limited Express,特急,Tokiwa 76,ときわ 76号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,,18:14,1621E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:18,18:20,1925E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:23,18:24,1224M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:27,18:29,1623E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:28,18:31,1750H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:33,18:34,1927E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,,18:39,22M,Limited Express,特急,Hitachi 22,ひたち 22号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:39,18:42,1625E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:48,18:50,1929E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:52,18:54,1832H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,18:59,19:00,1627E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:00,19:02,1228M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:06,19:07,78M,Limited Express,特急,Tokiwa 78,ときわ 78号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:08,19:10,1931E,Local,普通,,,Numazu,沼津
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:16,19:17,1629E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:23,19:24,1232M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:27,19:29,1631E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:30,19:32,1860H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:34,19:36,1933E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,,19:38,24M,Limited Express,特急,Hitachi 24,ひたち 24号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:44,19:45,1633E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,,19:49,1635E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:51,19:52,1930H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,19:53,19:54,1935E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:00,20:01,1236M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:04,20:06,1637E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:08,20:10,80M,Limited Express,特急,Tokiwa 80,ときわ 80号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:14,20:15,1937E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:24,20:25,1639E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:28,20:29,1240M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:33,20:34,1939E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,,20:37,26M,Limited Express,特急,Hitachi 26,ひたち 26号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:43,20:44,1986H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:45,20:47,1641E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:48,20:49,1242M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,20:53,20:54,1941E,Local,普通,,,Ito,伊東
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:01,21:02,2090H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:04,21:05,1643E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:06,21:08,82M,Limited Express,特急,Tokiwa 82,ときわ 82号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:10,21:13,1943E,Local,普通,,,Numazu,沼津
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:16,21:18,2080H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:24,21:25,1645E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:25,21:29,1246M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:35,21:36,1945E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,,21:39,28M,Limited Express,特急,Hitachi 28,ひたち 28号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:44,21:45,1647E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:53,21:54,1947E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,21:56,21:59,2160H,Rapid,快速,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:02,22:05,1949E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:06,22:08,84M,Limited Express,特急,Tokiwa 84,ときわ 84号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:11,22:12,1250M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:14,22:15,1649E,Local,普通,,,Numazu,沼津
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:22,22:24,1951E,Local,普通,,,Odawara,小田原
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:30,22:31,1252M,Local,普通,,,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:33,22:35,1651E,Local,普通,,,Kozu,国府津
+1,Ueno,上野,saturday_holiday,Inbound,上り,,22:39,30M,Limited Express,特急,Hitachi 30,ひたち 30号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:42,22:45,1953E,Local,普通,,,Atami,熱海
+1,Ueno,上野,saturday_holiday,Inbound,上り,22:52,22:54,1653E,Local,普通,,,Hiratsuka,平塚
+1,Ueno,上野,saturday_holiday,Inbound,上り,23:05,23:06,1955E,Local,普通,,,Tokyo,東京
+1,Ueno,上野,saturday_holiday,Inbound,上り,23:07,23:09,86M,Limited Express,特急,Tokiwa 86,ときわ 86号,Shinagawa,品川
+1,Ueno,上野,saturday_holiday,Outbound,下り,05:58,06:00,1820E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:25,06:26,1822E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:35,06:36,1520E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:46,06:48,3620E,Rapid,快速,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:48,06:49,1129M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:53,06:55,1824E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:58,,1M,Limited Express,特急,Hitachi 1,ひたち 1号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,06:56,06:59,1522E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:13,07:16,1524E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:23,07:24,1826E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:28,07:30,51M,Limited Express,特急,Tokiwa 51,ときわ 51号,Takahagi,高萩
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:32,07:33,1828E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:35,07:37,1526E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:38,07:40,1135M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:44,,1528E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:49,07:50,1530E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:55,07:57,1830E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,07:58,08:00,3M,Limited Express,特急,Hitachi 3,ひたち 3号,Sendai,仙台
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:00,08:01,3622E,Rapid,快速,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:06,08:07,1532E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:09,,1832E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:16,08:19,1834E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:21,,1536E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:26,08:30,1540E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:29,08:30,53M,Limited Express,特急,Tokiwa 53,ときわ 53号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:34,08:35,3920E,Rapid,快速,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:41,,1544E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:44,08:45,1838E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:49,,1548E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:56,,1550E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,08:58,,5M,Limited Express,特急,Hitachi 5,ひたち 5号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:03,09:04,1840E,Local,普通,,,Shim-Maebashi,新前橋
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:08,09:10,1556E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:11,09:12,1145M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:16,09:19,1558E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:21,09:23,1844E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:24,09:25,1147M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:26,09:30,3922E,Rapid,快速,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:29,09:30,55M,Limited Express,特急,Tokiwa 55,ときわ 55号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:35,09:37,1564E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:43,09:44,1846E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:41,09:44,1149M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:53,09:54,1566E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,09:58,,7M,Limited Express,特急,Hitachi 7,ひたち 7号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:04,10:05,1568E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:10,10:12,1151M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:13,10:14,1850E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:17,,1570E,Local,普通,,,Ueno,上野
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:24,10:25,1572E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:28,10:30,57M,Limited Express,特急,Tokiwa 57,ときわ 57号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:31,10:32,1153M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:34,10:37,1574E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:44,10:45,1852E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:49,10:51,1155M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:54,10:55,1576E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,10:58,,9M,Limited Express,特急,Hitachi 9,ひたち 9号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:04,11:06,1854E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:10,11:12,1157M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:14,11:16,1578E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:24,11:25,1856E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:28,11:30,59M,Limited Express,特急,Tokiwa 59,ときわ 59号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:31,11:32,1159M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:34,11:35,1580E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:44,11:45,1858E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:50,11:52,1161M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:54,11:55,1582E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,11:58,,11M,Limited Express,特急,Hitachi 11,ひたち 11号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:04,12:05,1860E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:10,12:12,1163M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:14,12:15,1584E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:24,12:27,1862E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:28,12:30,61M,Limited Express,特急,Tokiwa 61,ときわ 61号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:31,12:32,1165M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:34,12:35,1586E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:44,12:45,1864E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:50,12:52,1167M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:54,12:55,1588E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,12:58,,13M,Limited Express,特急,Hitachi 13,ひたち 13号,Sendai,仙台
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:04,13:05,1866E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:10,13:12,1169M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:13,13:16,1590E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:24,13:27,1868E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:28,13:30,63M,Limited Express,特急,Tokiwa 63,ときわ 63号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:31,13:32,1171M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:34,13:35,1592E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:44,13:45,1870E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:50,13:52,1173M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:54,13:55,1594E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,13:58,,15M,Limited Express,特急,Hitachi 15,ひたち 15号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:04,14:05,1872E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:10,14:12,1175M,Local,普通,,,Mito,水戸
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:13,14:17,1596E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:24,14:27,1874E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:28,14:30,65M,Limited Express,特急,Tokiwa 65,ときわ 65号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:31,14:32,1177M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:34,14:35,1598E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:44,14:45,1876E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:49,14:52,1179M,Local,普通,,,Mito,水戸
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:54,14:55,1620E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,14:58,,17M,Limited Express,特急,Hitachi 17,ひたち 17号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:04,15:05,1878E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:10,15:11,3181M,Special Rapid,特別快速,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:14,15:15,1622E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:25,15:27,1880E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:28,15:30,67M,Limited Express,特急,Tokiwa 67,ときわ 67号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:31,15:32,1185M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:34,15:35,1624E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:44,15:45,1882E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:50,15:51,1187M,Local,普通,,,Takahagi,高萩
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:54,15:55,1626E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,15:58,,19M,Limited Express,特急,Hitachi 19,ひたち 19号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:04,16:05,1884E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:10,16:11,3189M,Special Rapid,特別快速,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:14,16:15,1628E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:25,16:27,1886E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:28,16:30,69M,Limited Express,特急,Tokiwa 69,ときわ 69号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:31,16:32,1193M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:34,16:35,1630E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:44,16:45,1888E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:49,16:51,1195M,Local,普通,,,Takahagi,高萩
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:54,16:55,1632E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,16:58,,21M,Limited Express,特急,Hitachi 21,ひたち 21号,Sendai,仙台
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:04,17:05,1890E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:08,17:10,1197M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:13,17:14,1892E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:20,17:22,1791H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:24,17:25,1634E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:28,17:30,71M,Limited Express,特急,Tokiwa 71,ときわ 71号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:32,17:33,1199M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:34,17:35,1636E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:41,17:42,1894E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:48,17:50,1638E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:51,17:54,1781H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:56,17:57,1640E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,17:58,,23M,Limited Express,特急,Hitachi 23,ひたち 23号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:04,18:05,1896E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:08,18:10,1223M,Local,普通,,,Mito,水戸
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:14,18:16,1642E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:18,18:19,1893H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:23,18:25,1898E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:28,18:30,73M,Limited Express,特急,Tokiwa 73,ときわ 73号,Takahagi,高萩
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:31,18:32,1644E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:36,18:37,1920E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:39,18:40,1227M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:44,18:45,1646E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:47,18:49,1889H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:51,18:52,1922E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,18:58,,25M,Limited Express,特急,Hitachi 25,ひたち 25号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:03,19:05,1648E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:08,19:10,1231M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:13,19:15,1924E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:16,19:17,1951H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:19,19:20,1650E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:29,19:30,75M,Limited Express,特急,Tokiwa 75,ときわ 75号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:32,19:33,1926E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:37,19:38,1652E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:40,19:41,1235M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:44,19:46,1928E,Local,普通,,,Maebashi,前橋
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:47,19:48,1933H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:51,19:52,1654E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,19:58,,27M,Limited Express,特急,Hitachi 27,ひたち 27号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:02,20:04,1930E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:08,20:10,1239M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:10,20:11,1656E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:16,20:17,2061H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:21,20:22,1932E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:29,20:30,77M,Limited Express,特急,Tokiwa 77,ときわ 77号,Takahagi,高萩
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:31,20:32,1658E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:35,20:37,1660E,Local,普通,,,Koga,古河
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:40,20:41,1243M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:43,20:44,1934E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:46,20:47,2031H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:53,20:54,1662E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,20:59,,29M,Limited Express,特急,Hitachi 29,ひたち 29号,Iwaki,いわき
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:04,21:06,1936E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:11,21:15,1247M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:16,21:19,1664E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:22,21:24,2187H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:25,21:26,1938E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:29,21:30,79M,Limited Express,特急,Tokiwa 79,ときわ 79号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:35,21:37,1666E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:42,21:44,2191H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:44,21:45,1940E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:50,21:51,1668E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:53,21:54,1251M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,21:58,22:00,81M,Limited Express,特急,Tokiwa 81,ときわ 81号,Takahagi,高萩
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:04,22:05,1942E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:09,22:11,1253M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:14,22:15,1944E,Local,普通,,,Maebashi,前橋
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:21,22:22,2281H,Rapid,快速,,,Toride,取手
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:25,22:27,1670E,Local,普通,,,Koganei,小金井
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:28,22:30,83M,Limited Express,特急,Tokiwa 83,ときわ 83号,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:35,22:37,1946E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:41,22:42,2261H,Rapid,快速,,,Narita,成田
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:45,22:46,1672E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:50,22:52,1257M,Local,普通,,,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:53,22:54,1948E,Local,普通,,,Kagohara,籠原
+1,Ueno,上野,saturday_holiday,Outbound,下り,22:58,23:00,85M,Limited Express,特急,Tokiwa 85,ときわ 85号,Katsuta,勝田
+1,Ueno,上野,saturday_holiday,Outbound,下り,23:10,23:12,1259M,Local,普通,,,Tsuchiura,土浦
+1,Ueno,上野,saturday_holiday,Outbound,下り,23:13,23:14,1674E,Local,普通,,,Utsunomiya,宇都宮
+1,Ueno,上野,saturday_holiday,Outbound,下り,23:24,23:25,1950E,Local,普通,,,Takasaki,高崎
+1,Ueno,上野,saturday_holiday,Outbound,下り,23:36,23:38,1676E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Inbound,上り,06:22,,1821E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,06:25,,1521E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,06:34,06:35,1120M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,06:43,,1523E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,06:52,,1823E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,06:59,,1825E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,07:07,,1525E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,07:12,07:13,52M,Limited Express,特急,Tokiwa 52,ときわ 52号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,07:16,,1827E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,07:27,,1527E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,07:30,07:31,1124M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,07:34,,1829E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,07:37,07:38,54M,Limited Express,特急,Tokiwa 54,ときわ 54号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,07:40,,1529E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,07:44,07:44,656H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,07:46,,1831E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,07:51,,1531E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,07:56,07:57,1128M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,07:59,,1833E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,08:06,,1533E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,08:04,08:06,752H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:11,,1835E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,08:09,08:11,56M,Limited Express,特急,Tokiwa 56,ときわ 56号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:14,08:16,770H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:17,,1535E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,08:20,08:21,1132M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:22,,1837E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,08:25,08:27,730H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:28,,1537E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,08:30,08:33,754H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:35,,1839E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,08:38,08:39,1136M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:41,08:43,2M,Limited Express,特急,Hitachi 2,ひたち 2号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:44,,1539E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:48,,1841E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,08:50,08:51,1140M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,08:53,,1843E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,09:01,,1541E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:04,,1543E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,09:09,,1845E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:12,09:13,58M,Limited Express,特急,Tokiwa 58,ときわ 58号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:14,,1545E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,09:19,09:21,1144M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:22,,1847E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,09:30,,1547E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,09:34,09:35,1146M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:38,09:39,4M,Limited Express,特急,Hitachi 4,ひたち 4号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:41,,1849E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,09:44,,1549E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:53,,1851E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,09:56,09:57,1148M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,09:59,,1551E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,10:04,10:06,3150M,Special Rapid,特別快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,10:08,,1853E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,10:13,10:14,60M,Limited Express,特急,Tokiwa 60,ときわ 60号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,10:17,,1855E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,10:23,10:24,1152M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,10:26,,1553E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,10:35,,1555E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,10:42,10:43,6M,Limited Express,特急,Hitachi 6,ひたち 6号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,10:46,,1857E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,10:49,10:50,1154M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,10:56,,1557E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,11:04,11:05,3156M,Special Rapid,特別快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,11:07,,1859E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,11:13,11:14,62M,Limited Express,特急,Tokiwa 62,ときわ 62号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,11:16,,1559E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,11:26,,1861E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,11:30,11:32,1160M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,11:36,,1561E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,11:42,11:43,8M,Limited Express,特急,Hitachi 8,ひたち 8号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,11:46,,1863E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,11:49,11:50,1162M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,11:56,,1563E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,12:05,,1865E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,12:07,12:08,1164M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,12:13,12:14,64M,Limited Express,特急,Tokiwa 64,ときわ 64号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,12:16,,1565E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,12:26,,1867E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,12:30,12:32,1166M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,12:36,,1567E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,12:42,12:43,10M,Limited Express,特急,Hitachi 10,ひたち 10号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,12:46,,1869E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,12:49,12:50,1168M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,12:56,,1569E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,13:06,,1871E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,13:08,13:09,1170M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,13:14,13:15,66M,Limited Express,特急,Tokiwa 66,ときわ 66号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,13:17,,1571E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,13:26,,1873E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,13:29,13:32,1172M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,13:36,,1573E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,13:42,13:43,12M,Limited Express,特急,Hitachi 12,ひたち 12号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,13:46,,1875E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,13:49,13:50,1174M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,13:56,,1575E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,14:06,,1877E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,14:08,14:09,1176M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,14:14,14:15,68M,Limited Express,特急,Tokiwa 68,ときわ 68号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,14:16,,1577E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,14:26,,1879E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,14:29,14:30,1178M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,14:36,,1579E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,14:42,14:43,14M,Limited Express,特急,Hitachi 14,ひたち 14号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,14:46,,1881E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,14:49,14:50,1180M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,14:55,,1581E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,15:06,,1883E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,weekday,Inbound,上り,15:08,15:09,1182M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,15:14,15:15,70M,Limited Express,特急,Tokiwa 70,ときわ 70号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,15:17,,1583E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,15:26,,1885E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,15:29,15:30,1184M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,15:36,,1585E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,15:42,15:43,16M,Limited Express,特急,Hitachi 16,ひたち 16号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,15:46,,1887E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,15:49,15:50,1186M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,15:56,,1587E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,16:05,,1889E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,16:08,16:09,1188M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,16:14,16:15,72M,Limited Express,特急,Tokiwa 72,ときわ 72号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,16:17,,1589E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,weekday,Inbound,上り,16:26,,1891E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,16:29,16:30,1190M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,16:36,,1591E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,16:43,16:44,18M,Limited Express,特急,Hitachi 18,ひたち 18号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,16:46,,1893E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,16:56,,1593E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,16:59,17:01,1192M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,17:06,,1895E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,17:10,17:10,1642H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,17:13,17:14,74M,Limited Express,特急,Tokiwa 74,ときわ 74号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,17:16,,1897E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,17:23,,1595E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,17:26,17:27,1196M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,17:30,,1597E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,weekday,Inbound,上り,17:34,17:35,1660H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,17:38,,1899E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,17:43,17:44,20M,Limited Express,特急,Hitachi 20,ひたち 20号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,17:46,,1599E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,17:52,,1921E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,17:57,17:58,1220M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,18:00,,1621E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,18:06,,1623E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,18:10,,1923E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,18:13,18:15,76M,Limited Express,特急,Tokiwa 76,ときわ 76号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,18:16,,1625E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,18:19,,1627E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,18:26,,1925E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,18:34,,1629E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,18:37,18:38,1224M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,18:39,,1927E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,18:44,18:45,22M,Limited Express,特急,Hitachi 22,ひたち 22号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,18:47,,1631E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,18:54,,1929E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,19:00,,1633E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,19:04,19:05,1228M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,19:08,,1635E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,19:12,19:14,78M,Limited Express,特急,Tokiwa 78,ときわ 78号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,19:15,,1931E,Local,普通,,,Numazu,沼津
+2,Tokyo,東京,weekday,Inbound,上り,19:18,19:19,1890H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,19:22,,1637E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,19:30,,1639E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,19:35,19:36,1232M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,19:39,,1933E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,19:42,19:44,24M,Limited Express,特急,Hitachi 24,ひたち 24号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,19:45,,1641E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,19:49,19:49,1982H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,19:52,,1643E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,19:57,19:57,1988H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,20:00,,1935E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,20:06,20:08,1236M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,20:10,,1645E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,20:15,20:16,80M,Limited Express,特急,Tokiwa 80,ときわ 80号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,20:21,,1937E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,20:27,20:27,1986H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,20:30,,1647E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,20:34,20:35,1240M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,20:39,,1939E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,20:42,20:44,26M,Limited Express,特急,Hitachi 26,ひたち 26号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,20:52,,1649E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,20:55,20:56,1242M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,21:00,,1941E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,weekday,Inbound,上り,21:07,21:07,2094H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,21:10,,1651E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,21:13,21:14,82M,Limited Express,特急,Tokiwa 82,ときわ 82号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,21:18,,1943E,Local,普通,,,Numazu,沼津
+2,Tokyo,東京,weekday,Inbound,上り,21:23,21:23,2080H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,21:30,,1653E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,21:34,21:37,1246M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,21:41,,1945E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,21:44,21:46,28M,Limited Express,特急,Hitachi 28,ひたち 28号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,21:51,,1655E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,22:01,,1947E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,22:04,22:06,2142H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,22:10,,1949E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,22:12,22:14,84M,Limited Express,特急,Tokiwa 84,ときわ 84号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,22:17,22:18,1250M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,22:24,,1657E,Local,普通,,,Numazu,沼津
+2,Tokyo,東京,weekday,Inbound,上り,22:30,,1951E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,weekday,Inbound,上り,22:36,22:37,1252M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,22:39,,1659E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,weekday,Inbound,上り,22:44,22:45,30M,Limited Express,特急,Hitachi 30,ひたち 30号,Shinagawa,品川
+2,Tokyo,東京,weekday,Inbound,上り,22:50,,1953E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,weekday,Inbound,上り,22:59,,1661E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,weekday,Inbound,上り,23:11,,1955E,Local,普通,,,Tokyo,東京
+2,Tokyo,東京,weekday,Inbound,上り,23:14,23:15,86M,Limited Express,特急,Tokiwa 86,ときわ 86号,Shinagawa,品川
+2,Tokyo,東京,weekday,Outbound,下り,,05:53,1820E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,06:20,1822E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,06:30,1520E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,,06:41,3620E,Rapid,快速,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,06:43,06:44,1129M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,06:48,1824E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,06:52,06:53,1M,Limited Express,特急,Hitachi 1,ひたち 1号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,07:07,1524E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,07:18,1826E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,07:22,07:23,51M,Limited Express,特急,Tokiwa 51,ときわ 51号,Takahagi,高萩
+2,Tokyo,東京,weekday,Outbound,下り,,07:30,1526E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,07:30,07:32,1135M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,07:37,3622E,Rapid,快速,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,07:43,1828E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,07:47,1528E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,07:50,1830E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,07:51,07:52,3M,Limited Express,特急,Hitachi 3,ひたち 3号,Sendai,仙台
+2,Tokyo,東京,weekday,Outbound,下り,,07:56,1532E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,08:02,1534E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,08:05,1832E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,08:09,1834E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,,08:14,1536E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,08:17,1538E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,,08:21,1540E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,08:22,08:23,53M,Limited Express,特急,Tokiwa 53,ときわ 53号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,08:26,3920E,Rapid,快速,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,08:30,1542E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,08:34,1544E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,08:36,1836E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,08:40,1546E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,08:45,1548E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,08:48,1550E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,,08:51,1552E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,08:51,08:53,5M,Limited Express,特急,Hitachi 5,ひたち 5号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,08:55,1838E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,,08:59,1554E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,09:02,1556E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,09:06,1840E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,,09:11,1558E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,09:14,1560E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,09:17,09:18,1147M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,09:21,3922E,Rapid,快速,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,09:23,09:24,55M,Limited Express,特急,Tokiwa 55,ときわ 55号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,09:28,1562E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,weekday,Outbound,下り,,09:31,1564E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,,09:39,1842E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,09:45,1566E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,09:47,09:48,1149M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,09:50,1844E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,09:52,09:53,7M,Limited Express,特急,Hitachi 7,ひたち 7号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,09:59,1568E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,10:00,10:01,1151M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,10:09,1846E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,10:19,1572E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,10:22,10:23,57M,Limited Express,特急,Tokiwa 57,ときわ 57号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,10:25,10:26,1153M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,10:29,1574E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,10:39,1848E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,10:44,10:45,1155M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,10:49,1576E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,10:52,10:53,9M,Limited Express,特急,Hitachi 9,ひたち 9号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,10:59,1850E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,11:03,11:05,1157M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,11:09,1578E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,11:19,1852E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,11:22,11:23,59M,Limited Express,特急,Tokiwa 59,ときわ 59号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,11:25,11:26,1159M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,11:29,1580E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,11:39,1854E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,11:43,11:45,1161M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,11:49,1582E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,11:52,11:53,11M,Limited Express,特急,Hitachi 11,ひたち 11号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,11:59,1856E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,12:03,12:05,1163M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,12:09,1584E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,12:19,1858E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,12:22,12:23,61M,Limited Express,特急,Tokiwa 61,ときわ 61号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,12:25,12:26,1165M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,12:29,1586E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,12:39,1860E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,12:43,12:45,1167M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,12:49,1588E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,12:52,12:53,13M,Limited Express,特急,Hitachi 13,ひたち 13号,Sendai,仙台
+2,Tokyo,東京,weekday,Outbound,下り,,12:59,1862E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,13:03,13:05,1169M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,13:09,1590E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,13:19,1864E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,13:22,13:23,63M,Limited Express,特急,Tokiwa 63,ときわ 63号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,13:25,13:26,1171M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,13:29,1592E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,13:39,1866E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,13:44,13:45,1173M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,13:49,1594E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,13:52,13:53,15M,Limited Express,特急,Hitachi 15,ひたち 15号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,13:59,1868E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,14:03,14:05,1175M,Local,普通,,,Mito,水戸
+2,Tokyo,東京,weekday,Outbound,下り,,14:09,1596E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,14:19,1870E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,14:22,14:23,65M,Limited Express,特急,Tokiwa 65,ときわ 65号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,14:25,14:26,1177M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,14:29,1598E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,14:39,1872E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,14:43,14:45,1179M,Local,普通,,,Mito,水戸
+2,Tokyo,東京,weekday,Outbound,下り,,14:49,1620E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,14:52,14:53,17M,Limited Express,特急,Hitachi 17,ひたち 17号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,14:59,1874E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,15:03,15:05,3181M,Special Rapid,特別快速,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,15:09,1622E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,,15:19,1876E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,15:22,15:23,67M,Limited Express,特急,Tokiwa 67,ときわ 67号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,15:25,15:26,1185M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,15:29,1624E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,15:39,1878E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,15:43,15:45,1187M,Local,普通,,,Takahagi,高萩
+2,Tokyo,東京,weekday,Outbound,下り,,15:49,1626E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,15:52,15:53,19M,Limited Express,特急,Hitachi 19,ひたち 19号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,15:59,1880E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,16:03,16:05,3189M,Special Rapid,特別快速,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,16:09,1628E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,16:19,1882E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,16:22,16:23,69M,Limited Express,特急,Tokiwa 69,ときわ 69号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,16:25,16:26,1193M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,16:29,1630E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,16:39,1884E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,16:43,16:44,1195M,Local,普通,,,Takahagi,高萩
+2,Tokyo,東京,weekday,Outbound,下り,,16:49,1632E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,16:52,16:53,21M,Limited Express,特急,Hitachi 21,ひたち 21号,Sendai,仙台
+2,Tokyo,東京,weekday,Outbound,下り,,16:59,1886E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,17:03,17:05,1197M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,17:08,1634E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,17:15,17:16,1791H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,,17:19,1888E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,17:22,17:23,71M,Limited Express,特急,Tokiwa 71,ときわ 71号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,17:29,1636E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,17:30,17:31,1199M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,17:38,1890E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,17:39,17:40,1743H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,,17:42,1638E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,17:51,1640E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,17:52,17:53,23M,Limited Express,特急,Hitachi 23,ひたち 23号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,17:56,17:59,1223M,Local,普通,,,Mito,水戸
+2,Tokyo,東京,weekday,Outbound,下り,,18:02,1892E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,18:07,1642E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,,18:14,1894E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,18:16,18:18,1861H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,weekday,Outbound,下り,,18:21,1644E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,18:22,18:23,73M,Limited Express,特急,Tokiwa 73,ときわ 73号,Takahagi,高萩
+2,Tokyo,東京,weekday,Outbound,下り,,18:31,1896E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,18:32,18:33,1227M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,18:41,1646E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,18:42,18:44,1893H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,weekday,Outbound,下り,,18:46,1898E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,18:52,18:53,25M,Limited Express,特急,Hitachi 25,ひたち 25号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,18:58,1648E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,19:03,19:04,1231M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,19:09,1920E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,19:15,1650E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,19:18,19:19,1995H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,19:22,19:24,75M,Limited Express,特急,Tokiwa 75,ときわ 75号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,19:28,1922E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,19:31,1652E,Local,普通,,,Koga,古河
+2,Tokyo,東京,weekday,Outbound,下り,19:35,19:36,1235M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,19:39,1924E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,19:43,19:43,1991H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,weekday,Outbound,下り,,19:47,1654E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,19:52,19:53,27M,Limited Express,特急,Hitachi 27,ひたち 27号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,19:58,1926E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,20:02,20:03,1239M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,20:06,1656E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,20:13,20:13,2083H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,,20:17,1928E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,20:21,1658E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,20:22,20:23,77M,Limited Express,特急,Tokiwa 77,ときわ 77号,Takahagi,高萩
+2,Tokyo,東京,weekday,Outbound,下り,,20:29,1660E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,20:33,20:34,1243M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,20:38,1930E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,20:41,20:42,2089H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,weekday,Outbound,下り,,20:49,1662E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,20:52,20:54,29M,Limited Express,特急,Hitachi 29,ひたち 29号,Iwaki,いわき
+2,Tokyo,東京,weekday,Outbound,下り,,20:59,1932E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,21:03,21:05,1247M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,21:11,1664E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,21:15,21:17,2187H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,,21:20,1934E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,21:22,21:23,79M,Limited Express,特急,Tokiwa 79,ときわ 79号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,21:30,1666E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,21:35,21:37,2195H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,,21:39,1936E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,21:45,1668E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,21:47,21:48,1251M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,21:52,21:53,81M,Limited Express,特急,Tokiwa 81,ときわ 81号,Takahagi,高萩
+2,Tokyo,東京,weekday,Outbound,下り,,22:01,1938E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,22:03,22:04,1253M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,22:09,1940E,Local,普通,,,Maebashi,前橋
+2,Tokyo,東京,weekday,Outbound,下り,22:15,22:16,2281H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,weekday,Outbound,下り,,22:20,1670E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,weekday,Outbound,下り,22:22,22:23,83M,Limited Express,特急,Tokiwa 83,ときわ 83号,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,22:30,1942E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,22:35,22:36,2243H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,weekday,Outbound,下り,,22:41,1672E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,22:44,22:45,1257M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,,22:48,1944E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,weekday,Outbound,下り,22:52,22:53,85M,Limited Express,特急,Tokiwa 85,ときわ 85号,Katsuta,勝田
+2,Tokyo,東京,weekday,Outbound,下り,23:04,23:05,1259M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,weekday,Outbound,下り,,23:08,1674E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,weekday,Outbound,下り,,23:19,1946E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,weekday,Outbound,下り,,23:32,1676E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Inbound,上り,06:22,,1821E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,06:25,,1521E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,06:34,06:35,1120M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,06:43,,1523E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,06:52,,1823E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,06:59,,1825E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:07,,1525E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:12,07:13,52M,Limited Express,特急,Tokiwa 52,ときわ 52号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:18,,1827E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:26,,1527E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:30,07:32,1124M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:34,,1829E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:37,07:38,54M,Limited Express,特急,Tokiwa 54,ときわ 54号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:41,,1529E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:45,,1831E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:53,,1833E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,07:59,08:02,752H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:04,,1531E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:07,08:09,56M,Limited Express,特急,Tokiwa 56,ときわ 56号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:10,,1835E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:14,,1533E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:17,08:18,1134M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:19,,1837E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:26,,1535E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:30,08:32,754H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:35,,1839E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:39,08:41,2M,Limited Express,特急,Hitachi 2,ひたち 2号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:45,,1841E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:49,08:50,1138M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,08:53,,1537E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:01,,1843E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:04,09:05,1140M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:09,,1539E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:11,09:13,58M,Limited Express,特急,Tokiwa 58,ときわ 58号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:14,,1845E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:16,09:17,1142M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:19,,1541E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:24,,1847E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:28,,1543E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:31,09:32,1144M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:36,,1545E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:39,09:41,4M,Limited Express,特急,Hitachi 4,ひたち 4号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:43,09:44,1146M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:47,,1849E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:51,,1851E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,09:56,09:57,1148M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:00,,1547E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:06,,1853E,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:04,10:06,3150M,Special Rapid,特別快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:12,10:13,60M,Limited Express,特急,Tokiwa 60,ときわ 60号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:17,,1855E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:27,10:28,1152M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:30,,1549E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:38,,1551E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:42,10:43,6M,Limited Express,特急,Hitachi 6,ひたち 6号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:47,,1857E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:50,10:51,1154M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,10:56,,1553E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:04,11:05,3156M,Special Rapid,特別快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:06,,1859E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:13,11:14,62M,Limited Express,特急,Tokiwa 62,ときわ 62号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:16,,1555E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:26,,1861E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:30,11:32,1160M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:36,,1557E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:42,11:43,8M,Limited Express,特急,Hitachi 8,ひたち 8号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:46,,1863E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:49,11:50,1162M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,11:56,,1559E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:05,,1865E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:07,12:08,1164M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:13,12:14,64M,Limited Express,特急,Tokiwa 64,ときわ 64号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:16,,1561E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:26,,1867E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:29,12:30,1166M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:36,,1563E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:42,12:43,10M,Limited Express,特急,Hitachi 10,ひたち 10号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:46,,1869E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:49,12:50,1168M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,12:56,,1565E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:06,,1871E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:08,13:09,1170M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:14,13:15,66M,Limited Express,特急,Tokiwa 66,ときわ 66号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:17,,1567E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:26,,1873E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:29,13:32,1172M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:36,,1569E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:42,13:43,12M,Limited Express,特急,Hitachi 12,ひたち 12号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:46,,1875E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:49,13:50,1174M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,13:56,,1571E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:06,,1877E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:08,14:09,1176M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:14,14:15,68M,Limited Express,特急,Tokiwa 68,ときわ 68号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:16,,1573E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:26,,1879E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:29,14:30,1178M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:36,,1575E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:42,14:43,14M,Limited Express,特急,Hitachi 14,ひたち 14号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:49,,1881E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:49,14:50,1180M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,14:55,,1577E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:06,,1883E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:08,15:09,1182M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:14,15:15,70M,Limited Express,特急,Tokiwa 70,ときわ 70号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:17,,1579E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:26,,1885E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:29,15:30,1184M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:36,,1581E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:42,15:43,16M,Limited Express,特急,Hitachi 16,ひたち 16号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:46,,1887E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:49,15:50,1186M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,15:56,,1583E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:06,,1889E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:08,16:09,1188M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:14,16:15,72M,Limited Express,特急,Tokiwa 72,ときわ 72号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:17,,1585E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:26,,1891E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:28,16:29,1190M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:36,,1587E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:43,16:44,18M,Limited Express,特急,Hitachi 18,ひたち 18号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:47,,1893E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:52,16:53,1192M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,16:56,,1589E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:06,,1895E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:13,17:14,74M,Limited Express,特急,Tokiwa 74,ときわ 74号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:16,,1897E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:20,17:20,1680H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:22,,1591E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:25,17:26,1196M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:28,,1593E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:38,,1899E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:43,17:44,20M,Limited Express,特急,Hitachi 20,ひたち 20号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:46,,1595E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:51,,1921E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,17:58,,1597E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:00,18:02,1220M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:04,,1599E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:07,18:09,1788H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:10,,1923E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:13,18:15,76M,Limited Express,特急,Tokiwa 76,ときわ 76号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:19,,1621E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:25,,1925E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:29,18:30,1224M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:34,,1623E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:37,18:37,1750H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:39,,1927E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:44,18:45,22M,Limited Express,特急,Hitachi 22,ひたち 22号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:47,,1625E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,18:55,,1929E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:00,19:01,1832H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:05,,1627E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:07,19:08,1228M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:12,19:13,78M,Limited Express,特急,Tokiwa 78,ときわ 78号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:15,,1931E,Local,普通,,,Numazu,沼津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:23,,1629E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:29,19:30,1232M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:34,,1631E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:37,19:39,1860H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:41,,1933E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:43,19:44,24M,Limited Express,特急,Hitachi 24,ひたち 24号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:50,,1633E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:55,,1635E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,19:57,19:59,1930H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:00,,1935E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:06,20:08,1236M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:11,,1637E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:15,20:16,80M,Limited Express,特急,Tokiwa 80,ときわ 80号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:20,,1937E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:30,,1639E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:34,20:35,1240M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:39,,1939E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:42,20:44,26M,Limited Express,特急,Hitachi 26,ひたち 26号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:49,20:49,1986H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:52,,1641E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,20:54,20:55,1242M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:00,,1941E,Local,普通,,,Ito,伊東
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:07,21:08,2090H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:10,,1643E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:13,21:14,82M,Limited Express,特急,Tokiwa 82,ときわ 82号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:18,,1943E,Local,普通,,,Numazu,沼津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:23,21:24,2080H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:30,,1645E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:35,21:36,1246M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:41,,1945E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:44,21:46,28M,Limited Express,特急,Hitachi 28,ひたち 28号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,21:50,,1647E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:01,,1947E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:04,22:06,2160H,Rapid,快速,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:10,,1949E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:12,22:14,84M,Limited Express,特急,Tokiwa 84,ときわ 84号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:17,22:18,1250M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:20,,1649E,Local,普通,,,Numazu,沼津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:30,,1951E,Local,普通,,,Odawara,小田原
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:36,22:37,1252M,Local,普通,,,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:40,,1651E,Local,普通,,,Kozu,国府津
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:44,22:45,30M,Limited Express,特急,Hitachi 30,ひたち 30号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:51,,1953E,Local,普通,,,Atami,熱海
+2,Tokyo,東京,saturday_holiday,Inbound,上り,22:59,,1653E,Local,普通,,,Hiratsuka,平塚
+2,Tokyo,東京,saturday_holiday,Inbound,上り,23:11,,1955E,Local,普通,,,Tokyo,東京
+2,Tokyo,東京,saturday_holiday,Inbound,上り,23:14,23:15,86M,Limited Express,特急,Tokiwa 86,ときわ 86号,Shinagawa,品川
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,05:53,1820E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,06:20,1822E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,06:30,1520E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,06:41,3620E,Rapid,快速,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,06:43,06:44,1129M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,06:48,1824E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,06:51,1522E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,06:52,06:53,1M,Limited Express,特急,Hitachi 1,ひたち 1号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:07,1524E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:18,1826E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,07:22,07:23,51M,Limited Express,特急,Tokiwa 51,ときわ 51号,Takahagi,高萩
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:27,1828E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:29,1526E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,07:31,07:32,1135M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:38,1528E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:45,1530E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:50,1830E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,07:51,07:52,3M,Limited Express,特急,Hitachi 3,ひたち 3号,Sendai,仙台
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,07:55,3622E,Rapid,快速,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:01,1532E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:04,1832E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:11,1834E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:15,1536E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:21,1540E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,08:22,08:23,53M,Limited Express,特急,Tokiwa 53,ときわ 53号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:29,3920E,Rapid,快速,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:36,1544E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:39,1838E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:44,1548E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:51,1550E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,08:52,08:53,5M,Limited Express,特急,Hitachi 5,ひたち 5号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,08:58,1840E,Local,普通,,,Shim-Maebashi,新前橋
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:03,1556E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,09:05,09:06,1145M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:11,1558E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:16,1844E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,09:17,09:18,1147M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:21,3922E,Rapid,快速,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,09:23,09:24,55M,Limited Express,特急,Tokiwa 55,ときわ 55号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:30,1564E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,09:32,09:35,1149M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:38,1846E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:48,1566E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,09:52,09:53,7M,Limited Express,特急,Hitachi 7,ひたち 7号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,09:59,1568E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,10:04,10:05,1151M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:09,1850E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:12,1570E,Local,普通,,,Ueno,上野
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:19,1572E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,10:22,10:23,57M,Limited Express,特急,Tokiwa 57,ときわ 57号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,10:25,10:26,1153M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:29,1574E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:39,1852E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,10:42,10:44,1155M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:49,1576E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,10:52,10:53,9M,Limited Express,特急,Hitachi 9,ひたち 9号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,10:59,1854E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,11:03,11:05,1157M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,11:09,1578E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,11:19,1856E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,11:22,11:23,59M,Limited Express,特急,Tokiwa 59,ときわ 59号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,11:25,11:26,1159M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,11:29,1580E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,11:39,1858E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,11:43,11:45,1161M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,11:49,1582E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,11:52,11:53,11M,Limited Express,特急,Hitachi 11,ひたち 11号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,11:59,1860E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,12:03,12:05,1163M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,12:09,1584E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,12:19,1862E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,12:22,12:23,61M,Limited Express,特急,Tokiwa 61,ときわ 61号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,12:25,12:26,1165M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,12:29,1586E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,12:39,1864E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,12:43,12:45,1167M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,12:49,1588E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,12:52,12:53,13M,Limited Express,特急,Hitachi 13,ひたち 13号,Sendai,仙台
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,12:59,1866E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,13:03,13:05,1169M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,13:09,1590E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,13:19,1868E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,13:22,13:23,63M,Limited Express,特急,Tokiwa 63,ときわ 63号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,13:25,13:26,1171M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,13:29,1592E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,13:39,1870E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,13:44,13:45,1173M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,13:49,1594E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,13:52,13:53,15M,Limited Express,特急,Hitachi 15,ひたち 15号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,13:59,1872E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,14:03,14:05,1175M,Local,普通,,,Mito,水戸
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,14:09,1596E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,14:19,1874E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,14:22,14:23,65M,Limited Express,特急,Tokiwa 65,ときわ 65号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,14:25,14:26,1177M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,14:29,1598E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,14:39,1876E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,14:43,14:44,1179M,Local,普通,,,Mito,水戸
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,14:49,1620E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,14:52,14:53,17M,Limited Express,特急,Hitachi 17,ひたち 17号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,14:59,1878E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,15:03,15:05,3181M,Special Rapid,特別快速,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,15:09,1622E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,15:20,1880E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,15:22,15:23,67M,Limited Express,特急,Tokiwa 67,ときわ 67号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,15:25,15:26,1185M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,15:29,1624E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,15:39,1882E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,15:43,15:45,1187M,Local,普通,,,Takahagi,高萩
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,15:49,1626E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,15:52,15:53,19M,Limited Express,特急,Hitachi 19,ひたち 19号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,15:59,1884E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,16:03,16:05,3189M,Special Rapid,特別快速,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,16:09,1628E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,16:20,1886E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,16:22,16:23,69M,Limited Express,特急,Tokiwa 69,ときわ 69号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,16:25,16:26,1193M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,16:29,1630E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,16:40,1888E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,16:43,16:44,1195M,Local,普通,,,Takahagi,高萩
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,16:49,1632E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,16:52,16:53,21M,Limited Express,特急,Hitachi 21,ひたち 21号,Sendai,仙台
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:00,1890E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,17:02,17:03,1197M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:09,1892E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,17:15,17:15,1791H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:19,1634E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,17:22,17:23,71M,Limited Express,特急,Tokiwa 71,ときわ 71号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,17:26,17:27,1199M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:29,1636E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:36,1894E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:43,1638E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,17:44,17:46,1781H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,17:51,1640E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,17:52,17:53,23M,Limited Express,特急,Hitachi 23,ひたち 23号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:00,1896E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,18:01,18:03,1223M,Local,普通,,,Mito,水戸
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:09,1642E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,18:12,18:13,1893H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:18,1898E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,18:22,18:23,73M,Limited Express,特急,Tokiwa 73,ときわ 73号,Takahagi,高萩
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:27,1644E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:31,1920E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,18:33,18:34,1227M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:39,1646E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,18:42,18:42,1889H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:46,1922E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,18:52,18:53,25M,Limited Express,特急,Hitachi 25,ひたち 25号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,18:58,1648E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,19:02,19:03,1231M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:08,1924E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,19:10,19:11,1951H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:14,1650E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,19:22,19:24,75M,Limited Express,特急,Tokiwa 75,ときわ 75号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:27,1926E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:32,1652E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,19:34,19:35,1235M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:39,1928E,Local,普通,,,Maebashi,前橋
+2,Tokyo,東京,saturday_holiday,Outbound,下り,19:41,19:42,1933H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:46,1654E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,19:52,19:53,27M,Limited Express,特急,Hitachi 27,ひたち 27号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,19:57,1930E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,20:02,20:03,1239M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:06,1656E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,20:10,20:11,2061H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:16,1932E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,20:22,20:23,77M,Limited Express,特急,Tokiwa 77,ときわ 77号,Takahagi,高萩
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:25,1658E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:30,1660E,Local,普通,,,Koga,古河
+2,Tokyo,東京,saturday_holiday,Outbound,下り,20:33,20:34,1243M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:38,1934E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,20:40,20:41,2031H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:49,1662E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,20:52,20:54,29M,Limited Express,特急,Hitachi 29,ひたち 29号,Iwaki,いわき
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,20:59,1936E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,21:03,21:05,1247M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,21:11,1664E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,21:15,21:17,2187H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,21:20,1938E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,21:22,21:23,79M,Limited Express,特急,Tokiwa 79,ときわ 79号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,21:30,1666E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,21:35,21:37,2191H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,21:39,1940E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,21:45,1668E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,21:47,21:48,1251M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,21:52,21:53,81M,Limited Express,特急,Tokiwa 81,ときわ 81号,Takahagi,高萩
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,21:59,1942E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,22:03,22:04,1253M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,22:09,1944E,Local,普通,,,Maebashi,前橋
+2,Tokyo,東京,saturday_holiday,Outbound,下り,22:15,22:16,2281H,Rapid,快速,,,Toride,取手
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,22:20,1670E,Local,普通,,,Koganei,小金井
+2,Tokyo,東京,saturday_holiday,Outbound,下り,22:22,22:23,83M,Limited Express,特急,Tokiwa 83,ときわ 83号,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,22:30,1946E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,22:35,22:36,2261H,Rapid,快速,,,Narita,成田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,22:41,1672E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,22:44,22:45,1257M,Local,普通,,,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,22:48,1948E,Local,普通,,,Kagohara,籠原
+2,Tokyo,東京,saturday_holiday,Outbound,下り,22:52,22:53,85M,Limited Express,特急,Tokiwa 85,ときわ 85号,Katsuta,勝田
+2,Tokyo,東京,saturday_holiday,Outbound,下り,23:04,23:05,1259M,Local,普通,,,Tsuchiura,土浦
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,23:08,1674E,Local,普通,,,Utsunomiya,宇都宮
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,23:19,1950E,Local,普通,,,Takasaki,高崎
+2,Tokyo,東京,saturday_holiday,Outbound,下り,,23:32,1676E,Local,普通,,,Koganei,小金井
