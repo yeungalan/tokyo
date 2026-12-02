@@ -1,245 +1,245 @@
-station_seq,station_name_en,station_name_ja,day_type,direction_en,direction_ja,arrival,departure,train_number,train_type_en,train_type_ja,train_name_en,train_name_ja,destination_en,destination_ja
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,06:17,,610,Local,普通,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,06:52,,6A08,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,07:17,,760K,Rapid Limited Express,快速特急,,,Nishi-magome,西馬込
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,07:33,,7A12,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,07:55,,7A14,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,08:13,,8A20,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,08:31,,840,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,08:59,,844,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,09:29,,980,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,10:09,,1080a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,10:49,,1080b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,11:29,,1180,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,12:12,,1280a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,12:56,,1280b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,13:36,,1380,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,14:16,,1480a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,14:56,,1480b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,15:36,,1580,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,16:09,,1680,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,16:49,,1640,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,17:29,,1740a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,18:05,,1740b,Local,普通,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,18:28,,1852K,Rapid,快速,,,Nishi-magome,西馬込
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,18:50,,18A12,Limited Express,特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,19:27,,1900,Local,普通,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,19:53,,1950K,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,20:29,,2054K,Local,普通,,,Sōgosandō,宗吾参道
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,20:56,,2018,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,21:40,,2182K,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,22:20,,2258K,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,23:00,,22A08,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Inbound,上り,23:33,,23A10,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,05:51,511,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,06:18,6A09,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,06:36,661K,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,07:00,6A13,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,07:29,7A15,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,07:48,6A21,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,08:00,641,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,08:32,645,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,09:03,881,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,09:34,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,10:14,1081a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,10:54,1081b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,11:34,1181,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,12:25,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,13:05,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,13:45,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,14:25,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,15:05,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,15:45,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,16:17,1641a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,16:54,1641b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,17:34,1741,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,18:00,16A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,18:23,17A13,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,18:56,1701,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,19:27,1751K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,19:56,1855K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,20:21,1819,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,20:54,1983K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,21:46,1959K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,22:35,21A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,weekday,Outbound,下り,,23:08,21A11,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,06:15,,646,Local,普通,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,06:45,,6A06,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,07:03,,6A16,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,07:25,,7A20,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,08:06,,750K,Rapid,快速,,,Haneda Airport Terminal 1 and 2,羽田空港第１・第２ターミナル
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,08:41,,820,Local,普通,,,Keisei-Ueno,京成上野
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,09:06,,824,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,09:41,,924,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,10:18,,1080a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,10:56,,1080b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,11:36,,1180,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,12:16,,1280a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,12:56,,1280b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,13:36,,1380,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,14:16,,1480a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,14:56,,1480b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,15:36,,1580,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,16:16,,1680a,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,16:56,,1680b,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,17:36,,17A04,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,18:17,,18A06,Rapid,快速,,,Keisei-Takasago,京成高砂
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,18:59,,18A00,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,19:39,,19A02,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,20:17,,2050K,Rapid,快速,,,Keisei-Takasago,京成高砂
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,20:59,,20A08,Local,普通,,,Sōgosandō,宗吾参道
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,21:30,,21A14,Local,普通,,,Sōgosandō,宗吾参道
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,22:01,,21A22,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,22:34,,2224,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,23:05,,22A04,Local,普通,,,Keisei-Narita,京成成田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,05:51,547,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,06:18,6A07,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,06:33,6A17,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,07:00,6A21,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,07:34,751K,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,08:05,621,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,08:42,725,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,09:12,925,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,09:50,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,10:26,1081,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,11:05,1181a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,11:45,1181b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,12:25,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,13:05,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,13:45,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,14:25,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,15:05,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,15:45,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,16:25,1681,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,17:10,16A05,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,17:50,16A07,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,18:30,17A01,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,19:10,18A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,19:40,1751K,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,20:21,18A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,20:54,19A15,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,21:34,20A23,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,22:07,2025,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,22:41,21A05,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,06:11,610,Local,普通,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,06:46,6A08,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,07:11,760K,Rapid Limited Express,快速特急,,,Nishi-magome,西馬込
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,07:27,7A12,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,07:49,7A14,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,08:07,8A20,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,08:25,840,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,08:53,844,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,09:23,980,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,10:03,1080a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,10:43,1080b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,11:23,1180,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,12:06,1280a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,12:50,1280b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,13:30,1380,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,14:10,1480a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,14:50,1480b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,15:30,1580,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,16:03,1680,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,16:43,1640,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,17:23,1740a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,17:59,1740b,Local,普通,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,18:22,1852K,Rapid,快速,,,Nishi-magome,西馬込
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,18:44,18A12,Limited Express,特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,19:21,1900,Local,普通,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,19:47,1950K,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,20:23,2054K,Local,普通,,,Sōgosandō,宗吾参道
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,20:50,2018,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,21:34,2182K,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,22:14,2258K,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,22:54,22A08,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Inbound,上り,,23:27,23A10,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,05:57,,511,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,06:23,,6A09,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,06:42,,661K,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,07:05,,6A13,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,07:34,,7A15,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,07:54,,6A21,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,08:06,,641,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,08:37,,645,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,09:09,,881,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,09:40,,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,10:20,,1081a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,11:00,,1081b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,11:40,,1181,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,12:30,,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,13:10,,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,13:50,,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,14:30,,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,15:10,,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,15:50,,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,16:22,,1641a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,17:00,,1641b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,17:40,,1741,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,18:05,,16A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,18:29,,17A13,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,19:01,,1701,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,19:33,,1751K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,20:01,,1855K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,20:27,,1819,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,21:00,,1983K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,21:52,,1959K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,22:41,,21A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,weekday,Outbound,下り,23:14,,21A11,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,06:09,646,Local,普通,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,06:39,6A06,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,06:57,6A16,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,07:19,7A20,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,08:00,750K,Rapid,快速,,,Haneda Airport Terminal 1 and 2,羽田空港第１・第２ターミナル
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,08:35,820,Local,普通,,,Keisei-Ueno,京成上野
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,09:00,824,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,09:35,924,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,10:12,1080a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,10:50,1080b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,11:30,1180,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,12:10,1280a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,12:50,1280b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,13:30,1380,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,14:10,1480a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,14:50,1480b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,15:30,1580,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,16:10,1680a,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,16:50,1680b,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,17:30,17A04,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,18:11,18A06,Rapid,快速,,,Keisei-Takasago,京成高砂
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,18:53,18A00,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,19:33,19A02,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,20:11,2050K,Rapid,快速,,,Keisei-Takasago,京成高砂
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,20:53,20A08,Local,普通,,,Sōgosandō,宗吾参道
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,21:24,21A14,Local,普通,,,Sōgosandō,宗吾参道
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,21:55,21A22,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,22:28,2224,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,22:59,22A04,Local,普通,,,Keisei-Narita,京成成田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,05:57,,547,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,06:23,,6A07,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,06:38,,6A17,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,07:05,,6A21,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,07:39,,751K,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,08:11,,621,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,08:47,,725,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,09:18,,925,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,09:55,,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,10:32,,1081,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,11:10,,1181a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,11:50,,1181b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,12:30,,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,13:10,,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,13:50,,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,14:30,,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,15:10,,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,15:50,,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,16:30,,1681,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,17:16,,16A05,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,17:56,,16A07,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,18:36,,17A01,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,19:16,,18A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,19:45,,1751K,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,20:26,,18A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,20:59,,19A15,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,21:39,,20A23,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,22:13,,2025,Local,普通,,,Shibayama-Chiyoda,芝山千代田
-2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,22:46,,21A05,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田
+station_seq,station_name_en,station_name_ja,day_type,direction_en,direction_ja,arrival,departure,train_number,train_type_en,train_type_ja,train_name_en,train_name_ja,destination_en,destination_ja,operating_days_ja
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,06:17,,610,Local,普通,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,06:52,,6A08,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,07:17,,760K,Rapid Limited Express,快速特急,,,Nishi-magome,西馬込,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,07:33,,7A12,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,07:55,,7A14,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,08:13,,8A20,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,08:31,,840,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,08:59,,844,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,09:29,,980,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,10:09,,1080a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,10:49,,1080b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,11:29,,1180,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,12:12,,1280a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,12:56,,1280b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,13:36,,1380,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,14:16,,1480a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,14:56,,1480b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,15:36,,1580,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,16:09,,1680,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,16:49,,1640,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,17:29,,1740a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,18:05,,1740b,Local,普通,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,18:28,,1852K,Rapid,快速,,,Nishi-magome,西馬込,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,18:50,,18A12,Limited Express,特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,19:27,,1900,Local,普通,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,19:53,,1950K,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,20:29,,2054K,Local,普通,,,Sōgosandō,宗吾参道,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,20:56,,2018,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,21:40,,2182K,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,22:20,,2258K,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,23:00,,22A08,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Inbound,上り,23:33,,23A10,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,05:51,511,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,06:18,6A09,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,06:36,661K,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,07:00,6A13,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,07:29,7A15,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,07:48,6A21,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,08:00,641,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,08:32,645,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,09:03,881,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,09:34,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,10:14,1081a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,10:54,1081b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,11:34,1181,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,12:25,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,13:05,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,13:45,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,14:25,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,15:05,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,15:45,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,16:17,1641a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,16:54,1641b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,17:34,1741,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,18:00,16A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,18:23,17A13,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,18:56,1701,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,19:27,1751K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,19:56,1855K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,20:21,1819,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,20:54,1983K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,21:46,1959K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,22:35,21A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,weekday,Outbound,下り,,23:08,21A11,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,06:15,,646,Local,普通,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,06:45,,6A06,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,07:03,,6A16,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,07:25,,7A20,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,08:06,,750K,Rapid,快速,,,Haneda Airport Terminal 1 and 2,羽田空港第１・第２ターミナル,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,08:41,,820,Local,普通,,,Keisei-Ueno,京成上野,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,09:06,,824,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,09:41,,924,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,10:18,,1080a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,10:56,,1080b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,11:36,,1180,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,12:16,,1280a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,12:56,,1280b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,13:36,,1380,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,14:16,,1480a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,14:56,,1480b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,15:36,,1580,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,16:16,,1680a,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,16:56,,1680b,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,17:36,,17A04,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,18:17,,18A06,Rapid,快速,,,Keisei-Takasago,京成高砂,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,18:59,,18A00,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,19:39,,19A02,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,20:17,,2050K,Rapid,快速,,,Keisei-Takasago,京成高砂,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,20:59,,20A08,Local,普通,,,Sōgosandō,宗吾参道,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,21:30,,21A14,Local,普通,,,Sōgosandō,宗吾参道,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,22:01,,21A22,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,22:34,,2224,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Inbound,上り,23:05,,22A04,Local,普通,,,Keisei-Narita,京成成田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,05:51,547,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,06:18,6A07,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,06:33,6A17,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,07:00,6A21,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,07:34,751K,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,08:05,621,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,08:42,725,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,09:12,925,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,09:50,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,10:26,1081,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,11:05,1181a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,11:45,1181b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,12:25,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,13:05,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,13:45,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,14:25,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,15:05,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,15:45,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,16:25,1681,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,17:10,16A05,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,17:50,16A07,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,18:30,17A01,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,19:10,18A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,19:40,1751K,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,20:21,18A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,20:54,19A15,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,21:34,20A23,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,22:07,2025,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+1,Keisei-Narita,京成成田,saturday_holiday,Outbound,下り,,22:41,21A05,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,06:11,610,Local,普通,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,06:46,6A08,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,07:11,760K,Rapid Limited Express,快速特急,,,Nishi-magome,西馬込,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,07:27,7A12,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,07:49,7A14,Commuter Limited Express,通勤特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,08:07,8A20,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,08:25,840,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,08:53,844,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,09:23,980,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,10:03,1080a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,10:43,1080b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,11:23,1180,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,12:06,1280a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,12:50,1280b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,13:30,1380,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,14:10,1480a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,14:50,1480b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,15:30,1580,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,16:03,1680,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,16:43,1640,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,17:23,1740a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,17:59,1740b,Local,普通,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,18:22,1852K,Rapid,快速,,,Nishi-magome,西馬込,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,18:44,18A12,Limited Express,特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,19:21,1900,Local,普通,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,19:47,1950K,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,20:23,2054K,Local,普通,,,Sōgosandō,宗吾参道,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,20:50,2018,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,21:34,2182K,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,22:14,2258K,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,22:54,22A08,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Inbound,上り,,23:27,23A10,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,05:57,,511,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,06:23,,6A09,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,06:42,,661K,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,07:05,,6A13,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,07:34,,7A15,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,07:54,,6A21,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,08:06,,641,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,08:37,,645,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,09:09,,881,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,09:40,,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,10:20,,1081a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,11:00,,1081b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,11:40,,1181,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,12:30,,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,13:10,,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,13:50,,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,14:30,,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,15:10,,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,15:50,,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,16:22,,1641a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,17:00,,1641b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,17:40,,1741,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,18:05,,16A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,18:29,,17A13,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,19:01,,1701,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,19:33,,1751K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,20:01,,1855K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,20:27,,1819,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,21:00,,1983K,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,21:52,,1959K,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,22:41,,21A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,weekday,Outbound,下り,23:14,,21A11,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,06:09,646,Local,普通,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,06:39,6A06,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,06:57,6A16,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,07:19,7A20,Rapid Limited Express,快速特急,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,08:00,750K,Rapid,快速,,,Haneda Airport Terminal 1 and 2,羽田空港第１・第２ターミナル,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,08:35,820,Local,普通,,,Keisei-Ueno,京成上野,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,09:00,824,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,09:35,924,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,10:12,1080a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,10:50,1080b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,11:30,1180,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,12:10,1280a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,12:50,1280b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,13:30,1380,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,14:10,1480a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,14:50,1480b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,15:30,1580,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,16:10,1680a,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,16:50,1680b,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,17:30,17A04,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,18:11,18A06,Rapid,快速,,,Keisei-Takasago,京成高砂,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,18:53,18A00,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,19:33,19A02,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,20:11,2050K,Rapid,快速,,,Keisei-Takasago,京成高砂,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,20:53,20A08,Local,普通,,,Sōgosandō,宗吾参道,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,21:24,21A14,Local,普通,,,Sōgosandō,宗吾参道,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,21:55,21A22,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,22:28,2224,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Inbound,上り,,22:59,22A04,Local,普通,,,Keisei-Narita,京成成田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,05:57,,547,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,06:23,,6A07,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,06:38,,6A17,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,07:05,,6A21,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,07:39,,751K,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,08:11,,621,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,08:47,,725,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,09:18,,925,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,09:55,,981,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,10:32,,1081,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,11:10,,1181a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,11:50,,1181b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,12:30,,1281,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,13:10,,1381a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,13:50,,1381b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,14:30,,1481,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,15:10,,1581a,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,15:50,,1581b,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,16:30,,1681,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,17:16,,16A05,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,17:56,,16A07,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,18:36,,17A01,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,19:16,,18A03,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,19:45,,1751K,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,20:26,,18A09,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,20:59,,19A15,Rapid Limited Express,快速特急,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,21:39,,20A23,Rapid,快速,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,22:13,,2025,Local,普通,,,Shibayama-Chiyoda,芝山千代田,
+2,Higashi-Narita,東成田,saturday_holiday,Outbound,下り,22:46,,21A05,Limited Express,特急,,,Shibayama-Chiyoda,芝山千代田,

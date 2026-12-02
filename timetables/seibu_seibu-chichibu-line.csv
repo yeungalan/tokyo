@@ -1,954 +1,954 @@
-station_seq,station_name_en,station_name_ja,day_type,direction_en,direction_ja,arrival,departure,train_number,train_type_en,train_type_ja,train_name_en,train_name_ja,destination_en,destination_ja
-1,Agano,吾野,weekday,Inbound,上り,05:25,,5002,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,05:44,,5004,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,06:09,,5006,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,06:20,,5008,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,06:42,,5010,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,06:57,,5012,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,07:10,,5014,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,07:28,,5016,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,07:50,,5018,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,08:14,,5020,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,08:37,,5022,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,09:15,,5024,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,09:58,,5026,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,10:29,,5028,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,11:01,,5030,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,11:35,,5032,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,12:04,,5034,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,12:35,,5036,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,13:14,,5038,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,13:54,,5040,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,14:34,,5042,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,15:15,,5044,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,15:54,,5046,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,16:35,,5048,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,17:04,,5050,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,17:37,,5052,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,18:04,,5054,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,18:40,,5056,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,19:10,,5058,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,19:40,,5060,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,20:10,,5062,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,20:40,,5064,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,21:10,,5066,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,21:54,,5068,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Inbound,上り,22:40,,5070,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,weekday,Outbound,下り,,05:26,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,05:59,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,06:21,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,06:44,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,07:11,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,07:39,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,08:04,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,08:48,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,09:17,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,09:59,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,10:33,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,11:02,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,11:36,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,12:15,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,12:55,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,13:36,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,14:15,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,14:56,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,15:36,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,16:06,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,16:36,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,17:04,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,17:38,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,18:15,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,18:45,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,19:12,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,19:46,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,20:12,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,20:46,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,21:12,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,21:45,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,22:14,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,22:41,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,23:08,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,weekday,Outbound,下り,,23:36,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Inbound,上り,05:25,,5002,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,05:57,,5004,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,06:24,,5006,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,06:54,,5008,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,07:19,,5010,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,07:51,,5012,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,08:27,,5014,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,08:44,,5016,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,09:18,,5018,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,09:53,,5020,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,10:25,,5022,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,11:01,,5024,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,11:35,,5026,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,12:07,,5028,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,12:35,,5030,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,13:07,,5032,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,13:35,,5034,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,14:07,,5036,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,14:36,,5038,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,15:05,,5040,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,15:35,,5042,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,16:06,,5044,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,16:37,,5046,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,17:05,,5048,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,17:36,,5050,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,17:58,,5052,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,18:24,,5054,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,19:00,,5056,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,19:37,,5058,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,20:19,,5060,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,21:02,,5062,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,21:40,,5064,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Inbound,上り,22:36,,5066,Local,各駅停車,,,Hanno,飯能
-1,Agano,吾野,saturday_holiday,Outbound,下り,,05:27,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,05:57,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,06:24,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,06:55,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,07:36,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,08:18,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,08:48,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,09:18,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞
-1,Agano,吾野,saturday_holiday,Outbound,下り,,09:55,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,10:34,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,11:02,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,11:36,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,12:09,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,12:36,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,13:09,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,13:36,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,14:09,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,14:37,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,15:10,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,15:36,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,16:06,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,16:47,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,17:16,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,17:58,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,18:25,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,19:01,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,19:23,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,20:09,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,20:45,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,21:22,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,22:10,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,22:48,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-1,Agano,吾野,saturday_holiday,Outbound,下り,,23:34,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,05:20,05:21,5002,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,05:39,05:40,5004,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:04,06:05,5006,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:15,06:15,5008,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:37,06:37,5010,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:51,06:53,5012,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,07:05,07:06,5014,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,07:23,07:23,5016,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,07:45,07:46,5018,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,08:09,08:09,5020,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,08:32,08:32,5022,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,09:10,09:11,5024,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,09:53,09:54,5026,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,10:24,10:24,5028,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,10:56,10:56,5030,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,11:29,11:31,5032,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,11:59,11:59,5034,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,12:29,12:30,5036,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,13:09,13:09,5038,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,13:49,13:50,5040,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,14:29,14:30,5042,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,15:10,15:11,5044,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,15:49,15:50,5046,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,16:26,16:30,5048,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,16:59,16:59,5050,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,17:29,17:33,5052,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,17:59,18:00,5054,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,18:34,18:36,5056,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,19:05,19:05,5058,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,19:34,19:36,5060,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,20:05,20:05,5062,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,20:34,20:36,5064,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,21:05,21:05,5066,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,21:47,21:49,5068,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Inbound,上り,22:34,22:36,5070,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,05:31,05:31,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,06:03,06:07,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,06:26,06:28,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,06:48,06:51,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,07:15,07:15,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,07:44,07:46,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,08:08,08:09,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,08:52,08:53,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,09:22,09:22,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,10:03,10:03,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,10:38,10:41,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,11:06,11:07,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,11:41,11:42,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,12:19,12:20,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,13:00,13:00,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,13:41,13:42,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,14:19,14:20,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,15:00,15:01,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,15:41,15:42,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,16:10,16:11,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,16:40,16:42,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,17:08,17:09,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,17:42,17:44,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,18:20,18:20,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,18:50,18:50,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,19:17,19:17,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,19:50,19:51,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,20:17,20:17,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,20:50,20:51,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,21:17,21:17,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,21:49,21:50,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,22:18,22:19,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,22:45,22:46,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,23:12,23:13,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,weekday,Outbound,下り,23:40,23:41,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,05:20,05:21,5002,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,05:52,05:52,5004,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,06:19,06:19,5006,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,06:49,06:50,5008,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,07:14,07:15,5010,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,07:46,07:47,5012,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,08:10,08:22,5014,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,08:39,08:39,5016,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,09:13,09:13,5018,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,09:46,09:49,5020,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,10:20,10:20,5022,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,10:56,10:56,5024,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,11:27,11:31,5026,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,12:02,12:02,5028,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,12:28,12:31,5030,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,13:02,13:02,5032,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,13:28,13:31,5034,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,14:02,14:03,5036,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,14:28,14:31,5038,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,14:59,15:00,5040,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,15:29,15:30,5042,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,16:01,16:01,5044,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,16:31,16:33,5046,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,17:00,17:00,5048,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,17:30,17:32,5050,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,17:53,17:53,5052,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,18:19,18:19,5054,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,18:55,18:56,5056,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,19:26,19:33,5058,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,20:14,20:15,5060,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,20:57,20:57,5062,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,21:34,21:36,5064,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,22:30,22:32,5066,Local,各駅停車,,,Hanno,飯能
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,05:31,05:31,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,06:01,06:02,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,06:29,06:29,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,06:59,06:59,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,07:40,07:46,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,08:22,08:23,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,08:52,08:52,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,09:22,09:23,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,09:59,10:00,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,10:38,10:42,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,11:07,11:07,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,11:41,11:42,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,12:13,12:14,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,12:41,12:42,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,13:13,13:14,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,13:41,13:42,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,14:14,14:14,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,14:41,14:43,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,15:14,15:15,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,15:41,15:43,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,16:10,16:11,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,16:51,16:52,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,17:21,17:22,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,18:02,18:03,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,18:29,18:30,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,19:05,19:06,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,19:28,19:28,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,20:13,20:14,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,20:49,20:50,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,21:26,21:27,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,22:15,22:15,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,22:52,22:53,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,23:39,23:39,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Inbound,上り,05:16,05:16,5002,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,05:35,05:35,5004,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,06:00,06:01,5006,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,06:10,06:11,5008,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,06:32,06:33,5010,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,06:46,06:47,5012,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,07:01,07:01,5014,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,07:19,07:19,5016,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,07:41,07:41,5018,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,08:04,08:05,5020,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,08:27,08:28,5022,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,09:06,09:07,5024,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,09:49,09:49,5026,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,10:19,10:20,5028,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,10:52,10:52,5030,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,11:24,11:25,5032,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,11:54,11:55,5034,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,12:24,12:25,5036,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,13:04,13:05,5038,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,13:45,13:46,5040,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,14:24,14:25,5042,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,15:04,15:07,5044,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,15:45,15:46,5046,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,16:21,16:22,5048,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,16:54,16:55,5050,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,17:25,17:25,5052,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,17:55,17:55,5054,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,18:30,18:31,5056,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,19:00,19:01,5058,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,19:29,19:30,5060,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,20:00,20:01,5062,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,20:29,20:30,5064,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,21:00,21:01,5066,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,21:43,21:44,5068,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Inbound,上り,22:29,22:30,5070,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,weekday,Outbound,下り,05:34,05:36,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,06:10,06:11,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,06:31,06:34,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,06:54,06:55,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,07:19,07:19,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,07:49,07:49,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,08:13,08:13,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,08:56,08:57,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,09:26,09:26,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,10:07,10:07,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,10:44,10:45,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,11:10,11:10,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,11:45,11:46,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,12:23,12:25,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,13:04,13:05,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,13:45,13:46,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,14:23,14:25,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,15:04,15:05,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,15:45,15:46,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,16:14,16:15,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,16:45,16:46,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,17:12,17:13,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,17:47,17:48,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,18:24,18:24,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,18:53,18:54,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,19:21,19:21,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,19:54,19:54,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,20:21,20:21,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,20:54,20:54,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,21:21,21:21,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,21:53,21:54,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,22:22,22:23,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,22:49,22:49,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,23:16,23:16,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,weekday,Outbound,下り,23:44,23:44,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,05:16,05:16,5002,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,05:47,05:48,5004,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,06:14,06:15,5006,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,06:45,06:45,5008,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,07:10,07:10,5010,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,07:41,07:42,5012,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,08:06,08:07,5014,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,08:33,08:35,5016,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,09:08,09:09,5018,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,09:42,09:42,5020,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,10:16,10:16,5022,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,10:52,10:52,5024,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,11:23,11:23,5026,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,11:58,11:58,5028,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,12:24,12:24,5030,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,12:58,12:58,5032,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,13:24,13:24,5034,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,13:58,13:58,5036,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,14:24,14:24,5038,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,14:54,14:55,5040,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,15:25,15:25,5042,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,15:56,15:57,5044,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,16:27,16:27,5046,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,16:55,16:56,5048,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,17:22,17:26,5050,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,17:48,17:49,5052,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,18:14,18:15,5054,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,18:51,18:52,5056,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,19:22,19:22,5058,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,20:10,20:10,5060,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,20:50,20:53,5062,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,21:30,21:30,5064,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Inbound,上り,22:25,22:26,5066,Local,各駅停車,,,Hanno,飯能
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,05:35,05:35,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,06:05,06:06,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,06:33,06:33,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,07:03,07:04,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,07:49,07:50,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,08:26,08:27,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,08:56,08:56,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,09:26,09:27,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,10:04,10:09,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,10:45,10:46,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,11:11,11:11,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,11:45,11:46,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,12:17,12:18,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,12:45,12:46,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,13:17,13:18,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,13:45,13:46,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,14:18,14:18,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,14:46,14:46,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,15:18,15:19,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,15:46,15:47,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,16:14,16:15,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,16:55,16:56,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,17:25,17:26,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,18:06,18:06,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,18:33,18:34,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,19:09,19:09,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,19:32,19:32,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,20:18,20:18,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,20:53,20:53,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,21:30,21:31,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,22:18,22:19,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,22:56,22:56,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-3,Shomaru,正丸,saturday_holiday,Outbound,下り,23:42,23:43,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,05:10,05:10,5002,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,05:29,05:29,5004,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,05:54,05:54,5006,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:04,06:05,5008,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:26,06:27,5010,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:40,06:41,5012,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:54,06:55,5014,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,07:12,07:13,5016,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,07:35,07:35,5018,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,07:56,07:56,5020,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,08:21,08:22,5022,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,08:59,09:00,5024,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,09:42,09:43,5026,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,10:13,10:14,5028,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,10:43,10:44,5030,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,11:18,11:19,5032,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,11:48,11:49,5034,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,12:18,12:19,5036,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,12:58,12:59,5038,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,13:38,13:39,5040,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,14:18,14:19,5042,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,14:58,14:59,5044,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,15:38,15:39,5046,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,16:13,16:14,5048,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,16:48,16:49,5050,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,17:18,17:19,5052,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,17:49,17:49,5054,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,18:23,18:24,5056,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,18:54,18:55,5058,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,19:23,19:24,5060,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,19:54,19:55,5062,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,20:23,20:24,5064,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,20:54,20:55,5066,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,21:35,21:36,5068,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,22:23,22:24,5070,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,05:44,05:45,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,06:16,06:17,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,06:39,06:41,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,07:02,07:03,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,07:25,07:25,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,07:55,07:56,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,08:19,08:22,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,09:07,09:07,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,09:32,09:33,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,10:13,10:13,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,10:51,10:52,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,11:16,11:19,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,11:56,11:56,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,12:31,12:32,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,13:10,13:11,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,13:51,13:52,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,14:31,14:32,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,15:10,15:11,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,15:51,15:52,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,16:21,16:21,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,16:56,16:56,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,17:18,17:19,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,17:56,17:57,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,18:32,18:33,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,19:02,19:02,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,19:31,19:32,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,20:02,20:02,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,20:31,20:32,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,21:02,21:02,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,21:27,21:35,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,21:59,22:00,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,22:30,22:31,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,22:55,22:55,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,23:22,23:22,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,23:50,23:50,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,05:10,05:10,5002,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,05:41,05:42,5004,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,06:08,06:09,5006,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,06:39,06:39,5008,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,07:04,07:04,5010,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,07:31,07:36,5012,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,07:56,07:56,5014,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,08:24,08:24,5016,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,09:02,09:03,5018,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,09:36,09:36,5020,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,10:04,10:05,5022,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,10:43,10:44,5024,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,11:17,11:17,5026,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,11:48,11:52,5028,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,12:15,12:16,5030,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,12:48,12:52,5032,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,13:15,13:16,5034,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,13:48,13:52,5036,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,14:15,14:16,5038,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,14:48,14:49,5040,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,15:19,15:19,5042,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,15:50,15:51,5044,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,16:20,16:21,5046,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,16:49,16:49,5048,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,17:11,17:16,5050,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,17:42,17:43,5052,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,18:08,18:09,5054,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,18:41,18:45,5056,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,19:15,19:16,5058,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,20:04,20:04,5060,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,20:43,20:44,5062,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,21:24,21:24,5064,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,22:19,22:20,5066,Local,各駅停車,,,Hanno,飯能
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,05:41,05:42,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,06:16,06:16,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,06:39,06:39,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,07:11,07:12,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,07:55,07:56,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,08:33,08:35,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,09:02,09:03,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,09:35,09:36,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,10:15,10:15,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,10:51,10:52,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,11:17,11:17,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,11:51,11:52,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,12:23,12:24,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,12:51,12:52,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,13:23,13:24,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,13:52,13:52,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,14:24,14:24,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,14:56,14:57,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,15:26,15:27,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,15:58,15:58,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,16:20,16:21,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,17:01,17:02,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,17:32,17:33,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,18:15,18:16,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,18:40,18:42,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,19:15,19:15,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,19:40,19:40,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,20:24,20:24,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,20:59,20:59,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,21:39,21:39,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,22:27,22:27,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,23:02,23:02,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,23:48,23:49,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Inbound,上り,05:04,05:05,5002,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,05:23,05:24,5004,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,05:32,05:34,6,Limited Express,特急,Chichibu 6,ちちぶ 6号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,05:48,05:49,5006,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,05:59,05:59,5008,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,06:12,06:13,12,Limited Express,特急,Chichibu 12,ちちぶ 12号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,06:21,06:21,5010,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,06:35,06:35,5012,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,06:49,06:50,5014,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,07:07,07:08,5016,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,07:29,07:30,5018,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,07:50,07:51,5020,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,08:16,08:16,5022,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,08:29,08:31,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,08:54,08:55,5024,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,09:27,09:29,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,09:37,09:37,5026,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,10:08,10:08,5028,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,10:27,10:28,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,10:38,10:38,5030,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,11:13,11:13,5032,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,11:27,11:28,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,11:43,11:43,5034,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,12:13,12:13,5036,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,12:27,12:28,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,12:53,12:53,5038,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,13:27,13:28,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,13:33,13:33,5040,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,14:13,14:13,5042,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,14:27,14:28,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,14:53,14:53,5044,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,15:27,15:28,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,15:33,15:33,5046,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,16:08,16:08,5048,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,16:27,16:28,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,16:43,16:43,5050,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,17:13,17:13,5052,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,17:27,17:28,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,17:43,17:44,5054,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,18:18,18:18,5056,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,18:27,18:28,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,18:48,18:49,5058,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,19:18,19:18,5060,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,19:27,19:28,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,19:48,19:49,5062,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,20:18,20:18,5064,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,20:27,20:28,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,20:48,20:49,5066,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,21:27,21:28,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋
-5,Yokoze,横瀬,weekday,Inbound,上り,21:30,21:30,5068,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Inbound,上り,22:18,22:18,5070,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,weekday,Outbound,下り,05:49,05:49,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,06:21,06:21,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,06:45,06:49,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,07:07,07:07,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,07:29,07:30,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,08:00,08:01,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,08:07,08:08,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,08:26,08:30,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,08:54,08:55,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,09:11,09:12,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,09:37,09:37,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,09:46,09:47,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,10:17,10:18,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,10:47,10:48,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,10:56,10:56,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,11:23,11:28,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,11:42,11:43,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,12:00,12:01,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,12:36,12:37,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,12:42,12:43,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,13:15,13:15,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,13:42,13:43,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,13:56,13:56,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,14:36,14:37,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,14:42,14:43,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,15:15,15:15,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,15:42,15:43,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,15:56,15:56,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,16:25,16:28,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,16:42,16:43,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,17:00,17:01,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,17:23,17:28,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,17:43,17:44,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,18:01,18:01,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,18:37,18:37,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,18:46,18:48,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,19:06,19:07,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,19:36,19:37,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,19:47,19:48,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,20:06,20:07,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,20:36,20:37,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,20:47,20:48,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,21:06,21:07,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,21:39,21:40,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,21:46,21:47,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,22:04,22:04,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,22:35,22:35,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,22:47,22:47,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,22:59,23:00,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,23:26,23:27,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,weekday,Outbound,下り,23:54,23:55,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,05:04,05:05,5002,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,05:36,05:36,5004,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:03,06:03,5006,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:33,06:34,5008,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:53,06:54,70,Limited Express,特急,Chichibu 70,ちちぶ 70号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:58,06:59,5010,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,07:25,07:26,5012,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,07:29,07:30,72,Limited Express,特急,Chichibu 72,ちちぶ 72号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,07:50,07:51,5014,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:00,08:00,74,Limited Express,特急,Chichibu 74,ちちぶ 74号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:18,08:19,5016,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:30,08:31,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:57,08:57,5018,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,09:24,09:25,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,09:30,09:31,5020,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,09:58,10:00,5022,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,10:28,10:28,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,10:37,10:38,5024,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,11:11,11:12,5026,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,11:27,11:28,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,11:42,11:43,5028,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,12:10,12:10,5030,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,12:27,12:28,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,12:42,12:43,5032,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,13:10,13:10,5034,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,13:27,13:28,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,13:42,13:43,5036,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:10,14:10,5038,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:28,14:28,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:43,14:43,5040,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:52,14:53,80,Limited Express,特急,Chichibu 80,ちちぶ 80号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,15:13,15:14,5042,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,15:28,15:31,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,15:45,15:45,5044,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,16:15,16:15,5046,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,16:27,16:28,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,16:41,16:44,5048,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,17:03,17:06,5050,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,17:27,17:28,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,17:37,17:37,5052,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,18:03,18:03,5054,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,18:28,18:28,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,18:36,18:36,5056,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,19:10,19:10,5058,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,19:28,19:28,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,19:58,19:59,5060,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,20:28,20:28,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,20:37,20:38,5062,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,21:18,21:19,5064,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,21:27,21:28,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋
-5,Yokoze,横瀬,saturday_holiday,Inbound,上り,22:14,22:14,5066,Local,各駅停車,,,Hanno,飯能
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,05:46,05:46,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,06:20,06:21,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,06:43,06:44,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,07:16,07:16,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,07:38,07:39,61,Limited Express,特急,Chichibu 61,ちちぶ 61号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:00,08:00,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:09,08:10,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:39,08:40,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:45,08:46,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,09:07,09:07,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,09:40,,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,,09:44,6001,Local,各駅停車,,,Mitsumineguchi,三峰口
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,09:47,09:47,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:16,10:17,65,Limited Express,特急,Chichibu 65,ちちぶ 65号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:19,10:20,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:47,10:49,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:56,10:56,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,11:21,11:28,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,11:42,11:43,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,11:56,11:56,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,12:28,12:28,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,12:42,12:43,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,12:56,12:56,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,13:28,13:28,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,13:42,13:43,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,13:56,13:57,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,14:28,14:29,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,14:43,14:43,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,15:01,15:02,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,15:31,15:31,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,15:45,15:46,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,16:02,16:04,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,16:25,16:28,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,16:43,16:44,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,17:06,17:10,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,17:37,17:37,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,17:47,17:47,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,18:20,18:20,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,18:46,18:46,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,18:48,18:49,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,19:19,19:20,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,19:44,19:45,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,19:47,19:48,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,20:28,20:29,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,20:47,20:48,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,21:03,21:04,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,21:43,21:44,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,21:46,21:47,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,22:31,22:32,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,22:43,22:43,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,23:06,23:07,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-5,Yokoze,横瀬,saturday_holiday,Outbound,下り,23:53,23:53,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:01,5002,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:20,5004,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:29,6,Limited Express,特急,Chichibu 6,ちちぶ 6号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:45,5006,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:56,5008,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:08,12,Limited Express,特急,Chichibu 12,ちちぶ 12号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:18,5010,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:32,5012,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:46,5014,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,07:04,5016,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,07:26,5018,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,07:47,5020,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,08:13,5022,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,08:26,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,08:51,5024,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,09:24,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,09:34,5026,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,10:05,5028,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,10:24,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,10:35,5030,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,11:10,5032,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,11:24,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,11:40,5034,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,12:10,5036,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,12:24,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,12:50,5038,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,13:24,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,13:30,5040,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,14:10,5042,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,14:24,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,14:50,5044,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,15:24,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,15:30,5046,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,16:05,5048,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,16:24,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,16:40,5050,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,17:10,5052,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,17:24,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,17:40,5054,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,18:15,5056,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,18:24,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,18:45,5058,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,19:15,5060,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,19:24,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,19:45,5062,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,20:15,5064,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,20:24,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,20:45,5066,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,21:24,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,21:27,5068,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,22:15,5070,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,05:53,,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,06:25,,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,06:53,,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,07:11,,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,07:34,,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:05,,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:12,,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:34,,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:59,,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,09:16,,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,09:41,,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,09:51,,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,10:22,,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,10:52,,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,11:00,,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,11:32,,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,11:47,,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,12:05,,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,12:41,,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,12:47,,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,13:19,,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,13:47,,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,14:00,,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,14:41,,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,14:47,,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,15:19,,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,15:47,,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,16:00,,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,16:32,,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,16:47,,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,17:05,,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,17:32,,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,17:48,,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,18:05,,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,18:41,,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,18:53,,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,19:11,,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,19:41,,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,19:53,,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,20:11,,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,20:41,,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,20:53,,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,21:11,,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,21:44,,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,21:51,,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,22:08,,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,22:39,,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,22:52,,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,23:04,,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,23:31,,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,23:59,,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,05:01,5002,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,05:33,5004,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:00,5006,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:30,5008,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:50,70,Limited Express,特急,Chichibu 70,ちちぶ 70号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:55,5010,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:22,5012,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:25,72,Limited Express,特急,Chichibu 72,ちちぶ 72号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:47,5014,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:56,74,Limited Express,特急,Chichibu 74,ちちぶ 74号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,08:15,5016,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,08:26,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,08:54,5018,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,09:21,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,09:27,5020,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,09:55,5022,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,10:24,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,10:34,5024,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,11:08,5026,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,11:24,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,11:39,5028,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,12:07,5030,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,12:24,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,12:39,5032,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,13:07,5034,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,13:24,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,13:39,5036,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:07,5038,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:24,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:40,5040,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:49,80,Limited Express,特急,Chichibu 80,ちちぶ 80号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,15:10,5042,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,15:24,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,15:42,5044,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,16:12,5046,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,16:24,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,16:38,5048,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,17:00,5050,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,17:24,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,17:34,5052,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,18:00,5054,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,18:24,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,18:33,5056,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,19:07,5058,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,19:24,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,19:55,5060,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,20:24,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,20:34,5062,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,21:15,5064,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,21:24,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,22:11,5066,Local,各駅停車,,,Hanno,飯能
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,05:50,,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,06:25,,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,06:48,,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,07:20,,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,07:43,,61,Limited Express,特急,Chichibu 61,ちちぶ 61号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:04,,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:14,,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:44,,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:50,,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,09:11,,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,09:51,,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,09:48,09:57,6001,Local,各駅停車,,,Mitsumineguchi,三峰口
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,10:21,,65,Limited Express,特急,Chichibu 65,ちちぶ 65号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,10:24,,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,10:53,,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,11:00,,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,11:32,,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,11:47,,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,12:00,,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,12:32,,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,12:47,,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,13:00,,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,13:32,,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,13:47,,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,14:01,,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,14:33,,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,14:47,,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,15:06,,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,15:35,,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,15:50,,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,16:08,,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,16:32,,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,16:48,,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,17:14,,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,17:41,,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,17:51,,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,18:24,,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,18:50,,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,18:53,,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,19:24,,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,19:49,,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,19:52,,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,20:33,,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,20:52,,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,21:08,,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,21:48,,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,21:51,,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,22:36,,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,22:47,,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,23:11,,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父
-6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,23:57,,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父
+station_seq,station_name_en,station_name_ja,day_type,direction_en,direction_ja,arrival,departure,train_number,train_type_en,train_type_ja,train_name_en,train_name_ja,destination_en,destination_ja,operating_days_ja
+1,Agano,吾野,weekday,Inbound,上り,05:25,,5002,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,05:44,,5004,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,06:09,,5006,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,06:20,,5008,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,06:42,,5010,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,06:57,,5012,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,07:10,,5014,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,07:28,,5016,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,07:50,,5018,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,08:14,,5020,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,08:37,,5022,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,09:15,,5024,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,09:58,,5026,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,10:29,,5028,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,11:01,,5030,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,11:35,,5032,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,12:04,,5034,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,12:35,,5036,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,13:14,,5038,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,13:54,,5040,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,14:34,,5042,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,15:15,,5044,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,15:54,,5046,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,16:35,,5048,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,17:04,,5050,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,17:37,,5052,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,18:04,,5054,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,18:40,,5056,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,19:10,,5058,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,19:40,,5060,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,20:10,,5062,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,20:40,,5064,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,21:10,,5066,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,21:54,,5068,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Inbound,上り,22:40,,5070,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,weekday,Outbound,下り,,05:26,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,05:59,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,06:21,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,06:44,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,07:11,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,07:39,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,08:04,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,08:48,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,09:17,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,09:59,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,10:33,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,11:02,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,11:36,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,12:15,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,12:55,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,13:36,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,14:15,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,14:56,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,15:36,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,16:06,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,16:36,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,17:04,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,17:38,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,18:15,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,18:45,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,19:12,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,19:46,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,20:12,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,20:46,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,21:12,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,21:45,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,22:14,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,22:41,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,23:08,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,weekday,Outbound,下り,,23:36,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Inbound,上り,05:25,,5002,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,05:57,,5004,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,06:24,,5006,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,06:54,,5008,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,07:19,,5010,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,07:51,,5012,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,08:27,,5014,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,08:44,,5016,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,09:18,,5018,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,09:53,,5020,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,10:25,,5022,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,11:01,,5024,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,11:35,,5026,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,12:07,,5028,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,12:35,,5030,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,13:07,,5032,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,13:35,,5034,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,14:07,,5036,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,14:36,,5038,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,15:05,,5040,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,15:35,,5042,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,16:06,,5044,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,16:37,,5046,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,17:05,,5048,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,17:36,,5050,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,17:58,,5052,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,18:24,,5054,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,19:00,,5056,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,19:37,,5058,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,20:19,,5060,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,21:02,,5062,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,21:40,,5064,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Inbound,上り,22:36,,5066,Local,各駅停車,,,Hanno,飯能,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,05:27,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,05:57,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,06:24,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,06:55,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,07:36,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,08:18,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,08:48,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,09:18,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,09:55,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,10:34,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,11:02,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,11:36,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,12:09,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,12:36,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,13:09,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,13:36,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,14:09,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,14:37,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,15:10,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,15:36,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,16:06,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,16:47,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,17:16,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,17:58,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,18:25,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,19:01,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,19:23,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,20:09,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,20:45,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,21:22,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,22:10,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,22:48,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+1,Agano,吾野,saturday_holiday,Outbound,下り,,23:34,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,05:20,05:21,5002,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,05:39,05:40,5004,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:04,06:05,5006,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:15,06:15,5008,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:37,06:37,5010,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,06:51,06:53,5012,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,07:05,07:06,5014,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,07:23,07:23,5016,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,07:45,07:46,5018,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,08:09,08:09,5020,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,08:32,08:32,5022,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,09:10,09:11,5024,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,09:53,09:54,5026,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,10:24,10:24,5028,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,10:56,10:56,5030,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,11:29,11:31,5032,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,11:59,11:59,5034,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,12:29,12:30,5036,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,13:09,13:09,5038,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,13:49,13:50,5040,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,14:29,14:30,5042,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,15:10,15:11,5044,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,15:49,15:50,5046,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,16:26,16:30,5048,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,16:59,16:59,5050,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,17:29,17:33,5052,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,17:59,18:00,5054,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,18:34,18:36,5056,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,19:05,19:05,5058,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,19:34,19:36,5060,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,20:05,20:05,5062,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,20:34,20:36,5064,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,21:05,21:05,5066,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,21:47,21:49,5068,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Inbound,上り,22:34,22:36,5070,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,05:31,05:31,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,06:03,06:07,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,06:26,06:28,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,06:48,06:51,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,07:15,07:15,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,07:44,07:46,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,08:08,08:09,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,08:52,08:53,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,09:22,09:22,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,10:03,10:03,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,10:38,10:41,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,11:06,11:07,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,11:41,11:42,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,12:19,12:20,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,13:00,13:00,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,13:41,13:42,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,14:19,14:20,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,15:00,15:01,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,15:41,15:42,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,16:10,16:11,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,16:40,16:42,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,17:08,17:09,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,17:42,17:44,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,18:20,18:20,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,18:50,18:50,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,19:17,19:17,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,19:50,19:51,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,20:17,20:17,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,20:50,20:51,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,21:17,21:17,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,21:49,21:50,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,22:18,22:19,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,22:45,22:46,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,23:12,23:13,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,weekday,Outbound,下り,23:40,23:41,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,05:20,05:21,5002,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,05:52,05:52,5004,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,06:19,06:19,5006,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,06:49,06:50,5008,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,07:14,07:15,5010,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,07:46,07:47,5012,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,08:10,08:22,5014,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,08:39,08:39,5016,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,09:13,09:13,5018,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,09:46,09:49,5020,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,10:20,10:20,5022,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,10:56,10:56,5024,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,11:27,11:31,5026,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,12:02,12:02,5028,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,12:28,12:31,5030,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,13:02,13:02,5032,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,13:28,13:31,5034,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,14:02,14:03,5036,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,14:28,14:31,5038,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,14:59,15:00,5040,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,15:29,15:30,5042,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,16:01,16:01,5044,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,16:31,16:33,5046,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,17:00,17:00,5048,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,17:30,17:32,5050,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,17:53,17:53,5052,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,18:19,18:19,5054,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,18:55,18:56,5056,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,19:26,19:33,5058,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,20:14,20:15,5060,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,20:57,20:57,5062,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,21:34,21:36,5064,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Inbound,上り,22:30,22:32,5066,Local,各駅停車,,,Hanno,飯能,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,05:31,05:31,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,06:01,06:02,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,06:29,06:29,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,06:59,06:59,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,07:40,07:46,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,08:22,08:23,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,08:52,08:52,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,09:22,09:23,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,09:59,10:00,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,10:38,10:42,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,11:07,11:07,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,11:41,11:42,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,12:13,12:14,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,12:41,12:42,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,13:13,13:14,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,13:41,13:42,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,14:14,14:14,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,14:41,14:43,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,15:14,15:15,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,15:41,15:43,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,16:10,16:11,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,16:51,16:52,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,17:21,17:22,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,18:02,18:03,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,18:29,18:30,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,19:05,19:06,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,19:28,19:28,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,20:13,20:14,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,20:49,20:50,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,21:26,21:27,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,22:15,22:15,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,22:52,22:53,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+2,Nishi-Agano,西吾野,saturday_holiday,Outbound,下り,23:39,23:39,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Inbound,上り,05:16,05:16,5002,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,05:35,05:35,5004,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,06:00,06:01,5006,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,06:10,06:11,5008,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,06:32,06:33,5010,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,06:46,06:47,5012,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,07:01,07:01,5014,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,07:19,07:19,5016,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,07:41,07:41,5018,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,08:04,08:05,5020,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,08:27,08:28,5022,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,09:06,09:07,5024,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,09:49,09:49,5026,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,10:19,10:20,5028,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,10:52,10:52,5030,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,11:24,11:25,5032,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,11:54,11:55,5034,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,12:24,12:25,5036,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,13:04,13:05,5038,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,13:45,13:46,5040,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,14:24,14:25,5042,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,15:04,15:07,5044,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,15:45,15:46,5046,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,16:21,16:22,5048,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,16:54,16:55,5050,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,17:25,17:25,5052,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,17:55,17:55,5054,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,18:30,18:31,5056,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,19:00,19:01,5058,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,19:29,19:30,5060,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,20:00,20:01,5062,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,20:29,20:30,5064,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,21:00,21:01,5066,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,21:43,21:44,5068,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Inbound,上り,22:29,22:30,5070,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,weekday,Outbound,下り,05:34,05:36,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,06:10,06:11,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,06:31,06:34,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,06:54,06:55,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,07:19,07:19,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,07:49,07:49,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,08:13,08:13,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,08:56,08:57,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,09:26,09:26,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,10:07,10:07,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,10:44,10:45,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,11:10,11:10,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,11:45,11:46,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,12:23,12:25,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,13:04,13:05,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,13:45,13:46,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,14:23,14:25,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,15:04,15:05,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,15:45,15:46,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,16:14,16:15,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,16:45,16:46,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,17:12,17:13,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,17:47,17:48,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,18:24,18:24,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,18:53,18:54,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,19:21,19:21,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,19:54,19:54,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,20:21,20:21,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,20:54,20:54,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,21:21,21:21,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,21:53,21:54,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,22:22,22:23,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,22:49,22:49,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,23:16,23:16,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,weekday,Outbound,下り,23:44,23:44,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,05:16,05:16,5002,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,05:47,05:48,5004,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,06:14,06:15,5006,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,06:45,06:45,5008,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,07:10,07:10,5010,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,07:41,07:42,5012,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,08:06,08:07,5014,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,08:33,08:35,5016,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,09:08,09:09,5018,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,09:42,09:42,5020,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,10:16,10:16,5022,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,10:52,10:52,5024,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,11:23,11:23,5026,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,11:58,11:58,5028,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,12:24,12:24,5030,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,12:58,12:58,5032,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,13:24,13:24,5034,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,13:58,13:58,5036,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,14:24,14:24,5038,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,14:54,14:55,5040,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,15:25,15:25,5042,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,15:56,15:57,5044,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,16:27,16:27,5046,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,16:55,16:56,5048,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,17:22,17:26,5050,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,17:48,17:49,5052,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,18:14,18:15,5054,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,18:51,18:52,5056,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,19:22,19:22,5058,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,20:10,20:10,5060,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,20:50,20:53,5062,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,21:30,21:30,5064,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Inbound,上り,22:25,22:26,5066,Local,各駅停車,,,Hanno,飯能,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,05:35,05:35,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,06:05,06:06,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,06:33,06:33,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,07:03,07:04,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,07:49,07:50,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,08:26,08:27,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,08:56,08:56,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,09:26,09:27,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,10:04,10:09,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,10:45,10:46,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,11:11,11:11,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,11:45,11:46,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,12:17,12:18,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,12:45,12:46,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,13:17,13:18,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,13:45,13:46,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,14:18,14:18,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,14:46,14:46,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,15:18,15:19,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,15:46,15:47,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,16:14,16:15,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,16:55,16:56,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,17:25,17:26,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,18:06,18:06,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,18:33,18:34,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,19:09,19:09,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,19:32,19:32,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,20:18,20:18,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,20:53,20:53,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,21:30,21:31,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,22:18,22:19,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,22:56,22:56,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+3,Shomaru,正丸,saturday_holiday,Outbound,下り,23:42,23:43,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,05:10,05:10,5002,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,05:29,05:29,5004,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,05:54,05:54,5006,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:04,06:05,5008,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:26,06:27,5010,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:40,06:41,5012,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,06:54,06:55,5014,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,07:12,07:13,5016,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,07:35,07:35,5018,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,07:56,07:56,5020,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,08:21,08:22,5022,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,08:59,09:00,5024,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,09:42,09:43,5026,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,10:13,10:14,5028,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,10:43,10:44,5030,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,11:18,11:19,5032,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,11:48,11:49,5034,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,12:18,12:19,5036,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,12:58,12:59,5038,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,13:38,13:39,5040,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,14:18,14:19,5042,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,14:58,14:59,5044,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,15:38,15:39,5046,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,16:13,16:14,5048,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,16:48,16:49,5050,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,17:18,17:19,5052,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,17:49,17:49,5054,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,18:23,18:24,5056,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,18:54,18:55,5058,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,19:23,19:24,5060,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,19:54,19:55,5062,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,20:23,20:24,5064,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,20:54,20:55,5066,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,21:35,21:36,5068,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Inbound,上り,22:23,22:24,5070,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,05:44,05:45,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,06:16,06:17,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,06:39,06:41,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,07:02,07:03,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,07:25,07:25,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,07:55,07:56,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,08:19,08:22,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,09:07,09:07,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,09:32,09:33,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,10:13,10:13,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,10:51,10:52,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,11:16,11:19,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,11:56,11:56,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,12:31,12:32,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,13:10,13:11,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,13:51,13:52,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,14:31,14:32,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,15:10,15:11,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,15:51,15:52,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,16:21,16:21,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,16:56,16:56,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,17:18,17:19,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,17:56,17:57,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,18:32,18:33,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,19:02,19:02,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,19:31,19:32,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,20:02,20:02,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,20:31,20:32,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,21:02,21:02,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,21:27,21:35,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,21:59,22:00,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,22:30,22:31,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,22:55,22:55,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,23:22,23:22,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,weekday,Outbound,下り,23:50,23:50,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,05:10,05:10,5002,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,05:41,05:42,5004,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,06:08,06:09,5006,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,06:39,06:39,5008,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,07:04,07:04,5010,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,07:31,07:36,5012,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,07:56,07:56,5014,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,08:24,08:24,5016,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,09:02,09:03,5018,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,09:36,09:36,5020,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,10:04,10:05,5022,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,10:43,10:44,5024,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,11:17,11:17,5026,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,11:48,11:52,5028,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,12:15,12:16,5030,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,12:48,12:52,5032,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,13:15,13:16,5034,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,13:48,13:52,5036,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,14:15,14:16,5038,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,14:48,14:49,5040,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,15:19,15:19,5042,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,15:50,15:51,5044,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,16:20,16:21,5046,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,16:49,16:49,5048,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,17:11,17:16,5050,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,17:42,17:43,5052,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,18:08,18:09,5054,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,18:41,18:45,5056,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,19:15,19:16,5058,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,20:04,20:04,5060,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,20:43,20:44,5062,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,21:24,21:24,5064,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Inbound,上り,22:19,22:20,5066,Local,各駅停車,,,Hanno,飯能,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,05:41,05:42,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,06:16,06:16,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,06:39,06:39,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,07:11,07:12,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,07:55,07:56,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,08:33,08:35,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,09:02,09:03,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,09:35,09:36,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,10:15,10:15,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,10:51,10:52,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,11:17,11:17,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,11:51,11:52,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,12:23,12:24,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,12:51,12:52,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,13:23,13:24,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,13:52,13:52,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,14:24,14:24,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,14:56,14:57,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,15:26,15:27,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,15:58,15:58,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,16:20,16:21,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,17:01,17:02,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,17:32,17:33,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,18:15,18:16,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,18:40,18:42,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,19:15,19:15,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,19:40,19:40,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,20:24,20:24,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,20:59,20:59,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,21:39,21:39,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,22:27,22:27,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,23:02,23:02,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+4,Ashigakubo,芦ヶ久保,saturday_holiday,Outbound,下り,23:48,23:49,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Inbound,上り,05:04,05:05,5002,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,05:23,05:24,5004,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,05:32,05:34,6,Limited Express,特急,Chichibu 6,ちちぶ 6号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,05:48,05:49,5006,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,05:59,05:59,5008,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,06:12,06:13,12,Limited Express,特急,Chichibu 12,ちちぶ 12号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,06:21,06:21,5010,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,06:35,06:35,5012,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,06:49,06:50,5014,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,07:07,07:08,5016,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,07:29,07:30,5018,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,07:50,07:51,5020,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,08:16,08:16,5022,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,08:29,08:31,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,08:54,08:55,5024,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,09:27,09:29,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,09:37,09:37,5026,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,10:08,10:08,5028,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,10:27,10:28,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,10:38,10:38,5030,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,11:13,11:13,5032,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,11:27,11:28,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,11:43,11:43,5034,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,12:13,12:13,5036,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,12:27,12:28,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,12:53,12:53,5038,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,13:27,13:28,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,13:33,13:33,5040,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,14:13,14:13,5042,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,14:27,14:28,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,14:53,14:53,5044,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,15:27,15:28,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,15:33,15:33,5046,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,16:08,16:08,5048,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,16:27,16:28,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,16:43,16:43,5050,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,17:13,17:13,5052,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,17:27,17:28,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,17:43,17:44,5054,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,18:18,18:18,5056,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,18:27,18:28,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,18:48,18:49,5058,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,19:18,19:18,5060,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,19:27,19:28,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,19:48,19:49,5062,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,20:18,20:18,5064,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,20:27,20:28,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,20:48,20:49,5066,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,21:27,21:28,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋,
+5,Yokoze,横瀬,weekday,Inbound,上り,21:30,21:30,5068,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Inbound,上り,22:18,22:18,5070,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,weekday,Outbound,下り,05:49,05:49,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,06:21,06:21,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,06:45,06:49,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,07:07,07:07,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,07:29,07:30,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,08:00,08:01,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,08:07,08:08,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,08:26,08:30,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,08:54,08:55,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,09:11,09:12,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,09:37,09:37,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,09:46,09:47,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,10:17,10:18,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,10:47,10:48,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,10:56,10:56,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,11:23,11:28,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,11:42,11:43,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,12:00,12:01,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,12:36,12:37,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,12:42,12:43,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,13:15,13:15,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,13:42,13:43,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,13:56,13:56,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,14:36,14:37,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,14:42,14:43,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,15:15,15:15,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,15:42,15:43,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,15:56,15:56,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,16:25,16:28,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,16:42,16:43,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,17:00,17:01,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,17:23,17:28,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,17:43,17:44,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,18:01,18:01,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,18:37,18:37,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,18:46,18:48,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,19:06,19:07,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,19:36,19:37,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,19:47,19:48,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,20:06,20:07,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,20:36,20:37,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,20:47,20:48,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,21:06,21:07,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,21:39,21:40,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,21:46,21:47,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,22:04,22:04,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,22:35,22:35,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,22:47,22:47,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,22:59,23:00,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,23:26,23:27,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,weekday,Outbound,下り,23:54,23:55,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,05:04,05:05,5002,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,05:36,05:36,5004,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:03,06:03,5006,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:33,06:34,5008,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:53,06:54,70,Limited Express,特急,Chichibu 70,ちちぶ 70号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,06:58,06:59,5010,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,07:25,07:26,5012,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,07:29,07:30,72,Limited Express,特急,Chichibu 72,ちちぶ 72号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,07:50,07:51,5014,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:00,08:00,74,Limited Express,特急,Chichibu 74,ちちぶ 74号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:18,08:19,5016,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:30,08:31,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,08:57,08:57,5018,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,09:24,09:25,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,09:30,09:31,5020,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,09:58,10:00,5022,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,10:28,10:28,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,10:37,10:38,5024,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,11:11,11:12,5026,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,11:27,11:28,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,11:42,11:43,5028,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,12:10,12:10,5030,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,12:27,12:28,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,12:42,12:43,5032,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,13:10,13:10,5034,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,13:27,13:28,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,13:42,13:43,5036,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:10,14:10,5038,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:28,14:28,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:43,14:43,5040,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,14:52,14:53,80,Limited Express,特急,Chichibu 80,ちちぶ 80号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,15:13,15:14,5042,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,15:28,15:31,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,15:45,15:45,5044,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,16:15,16:15,5046,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,16:27,16:28,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,16:41,16:44,5048,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,17:03,17:06,5050,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,17:27,17:28,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,17:37,17:37,5052,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,18:03,18:03,5054,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,18:28,18:28,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,18:36,18:36,5056,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,19:10,19:10,5058,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,19:28,19:28,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,19:58,19:59,5060,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,20:28,20:28,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,20:37,20:38,5062,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,21:18,21:19,5064,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,21:27,21:28,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋,
+5,Yokoze,横瀬,saturday_holiday,Inbound,上り,22:14,22:14,5066,Local,各駅停車,,,Hanno,飯能,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,05:46,05:46,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,06:20,06:21,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,06:43,06:44,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,07:16,07:16,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,07:38,07:39,61,Limited Express,特急,Chichibu 61,ちちぶ 61号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:00,08:00,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:09,08:10,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:39,08:40,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,08:45,08:46,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,09:07,09:07,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,09:40,,6001,Local,各駅停車,,,Mitsumineguchi / Nagatoro,三峰口 / 長瀞,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,,09:44,6001,Local,各駅停車,,,Mitsumineguchi,三峰口,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,09:47,09:47,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:16,10:17,65,Limited Express,特急,Chichibu 65,ちちぶ 65号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:19,10:20,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:47,10:49,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,10:56,10:56,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,11:21,11:28,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,11:42,11:43,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,11:56,11:56,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,12:28,12:28,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,12:42,12:43,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,12:56,12:56,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,13:28,13:28,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,13:42,13:43,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,13:56,13:57,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,14:28,14:29,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,14:43,14:43,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,15:01,15:02,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,15:31,15:31,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,15:45,15:46,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,16:02,16:04,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,16:25,16:28,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,16:43,16:44,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,17:06,17:10,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,17:37,17:37,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,17:47,17:47,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,18:20,18:20,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,18:46,18:46,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,18:48,18:49,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,19:19,19:20,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,19:44,19:45,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,19:47,19:48,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,20:28,20:29,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,20:47,20:48,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,21:03,21:04,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,21:43,21:44,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,21:46,21:47,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,22:31,22:32,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,22:43,22:43,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,23:06,23:07,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+5,Yokoze,横瀬,saturday_holiday,Outbound,下り,23:53,23:53,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:01,5002,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:20,5004,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:29,6,Limited Express,特急,Chichibu 6,ちちぶ 6号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:45,5006,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,05:56,5008,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:08,12,Limited Express,特急,Chichibu 12,ちちぶ 12号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:18,5010,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:32,5012,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,06:46,5014,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,07:04,5016,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,07:26,5018,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,07:47,5020,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,08:13,5022,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,08:26,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,08:51,5024,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,09:24,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,09:34,5026,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,10:05,5028,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,10:24,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,10:35,5030,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,11:10,5032,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,11:24,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,11:40,5034,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,12:10,5036,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,12:24,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,12:50,5038,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,13:24,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,13:30,5040,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,14:10,5042,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,14:24,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,14:50,5044,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,15:24,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,15:30,5046,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,16:05,5048,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,16:24,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,16:40,5050,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,17:10,5052,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,17:24,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,17:40,5054,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,18:15,5056,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,18:24,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,18:45,5058,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,19:15,5060,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,19:24,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,19:45,5062,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,20:15,5064,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,20:24,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,20:45,5066,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,21:24,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,21:27,5068,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Inbound,上り,,22:15,5070,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,05:53,,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,06:25,,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,06:53,,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,07:11,,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,07:34,,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:05,,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:12,,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:34,,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,08:59,,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,09:16,,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,09:41,,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,09:51,,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,10:22,,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,10:52,,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,11:00,,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,11:32,,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,11:47,,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,12:05,,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,12:41,,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,12:47,,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,13:19,,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,13:47,,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,14:00,,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,14:41,,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,14:47,,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,15:19,,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,15:47,,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,16:00,,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,16:32,,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,16:47,,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,17:05,,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,17:32,,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,17:48,,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,18:05,,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,18:41,,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,18:53,,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,19:11,,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,19:41,,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,19:53,,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,20:11,,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,20:41,,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,20:53,,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,21:11,,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,21:44,,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,21:51,,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,22:08,,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,22:39,,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,22:52,,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,23:04,,5065,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,23:31,,5067,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,weekday,Outbound,下り,23:59,,5069,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,05:01,5002,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,05:33,5004,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:00,5006,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:30,5008,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:50,70,Limited Express,特急,Chichibu 70,ちちぶ 70号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,06:55,5010,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:22,5012,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:25,72,Limited Express,特急,Chichibu 72,ちちぶ 72号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:47,5014,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,07:56,74,Limited Express,特急,Chichibu 74,ちちぶ 74号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,08:15,5016,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,08:26,22,Limited Express,特急,Chichibu 22,ちちぶ 22号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,08:54,5018,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,09:21,24,Limited Express,特急,Chichibu 24,ちちぶ 24号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,09:27,5020,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,09:55,5022,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,10:24,26,Limited Express,特急,Chichibu 26,ちちぶ 26号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,10:34,5024,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,11:08,5026,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,11:24,28,Limited Express,特急,Chichibu 28,ちちぶ 28号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,11:39,5028,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,12:07,5030,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,12:24,30,Limited Express,特急,Chichibu 30,ちちぶ 30号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,12:39,5032,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,13:07,5034,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,13:24,32,Limited Express,特急,Chichibu 32,ちちぶ 32号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,13:39,5036,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:07,5038,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:24,34,Limited Express,特急,Chichibu 34,ちちぶ 34号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:40,5040,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,14:49,80,Limited Express,特急,Chichibu 80,ちちぶ 80号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,15:10,5042,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,15:24,36,Limited Express,特急,Chichibu 36,ちちぶ 36号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,15:42,5044,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,16:12,5046,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,16:24,40,Limited Express,特急,Chichibu 40,ちちぶ 40号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,16:38,5048,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,17:00,5050,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,17:24,44,Limited Express,特急,Chichibu 44,ちちぶ 44号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,17:34,5052,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,18:00,5054,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,18:24,48,Limited Express,特急,Chichibu 48,ちちぶ 48号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,18:33,5056,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,19:07,5058,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,19:24,52,Limited Express,特急,Chichibu 52,ちちぶ 52号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,19:55,5060,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,20:24,56,Limited Express,特急,Chichibu 56,ちちぶ 56号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,20:34,5062,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,21:15,5064,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,21:24,60,Limited Express,特急,Chichibu 60,ちちぶ 60号,Ikebukuro,池袋,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Inbound,上り,,22:11,5066,Local,各駅停車,,,Hanno,飯能,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,05:50,,5001,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,06:25,,5003,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,06:48,,5005,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,07:20,,5007,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,07:43,,61,Limited Express,特急,Chichibu 61,ちちぶ 61号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:04,,5009,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:14,,3,Limited Express,特急,Chichibu 3,ちちぶ 3号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:44,,5011,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,08:50,,5,Limited Express,特急,Chichibu 5,ちちぶ 5号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,09:11,,5013,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,09:51,,7,Limited Express,特急,Chichibu 7,ちちぶ 7号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,09:48,09:57,6001,Local,各駅停車,,,Mitsumineguchi,三峰口,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,10:21,,65,Limited Express,特急,Chichibu 65,ちちぶ 65号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,10:24,,5015,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,10:53,,9,Limited Express,特急,Chichibu 9,ちちぶ 9号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,11:00,,5017,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,11:32,,5019,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,11:47,,11,Limited Express,特急,Chichibu 11,ちちぶ 11号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,12:00,,5021,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,12:32,,5023,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,12:47,,13,Limited Express,特急,Chichibu 13,ちちぶ 13号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,13:00,,5025,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,13:32,,5027,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,13:47,,15,Limited Express,特急,Chichibu 15,ちちぶ 15号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,14:01,,5029,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,14:33,,5031,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,14:47,,17,Limited Express,特急,Chichibu 17,ちちぶ 17号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,15:06,,5033,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,15:35,,5035,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,15:50,,19,Limited Express,特急,Chichibu 19,ちちぶ 19号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,16:08,,5037,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,16:32,,5039,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,16:48,,21,Limited Express,特急,Chichibu 21,ちちぶ 21号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,17:14,,5041,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,17:41,,5043,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,17:51,,25,Limited Express,特急,Chichibu 25,ちちぶ 25号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,18:24,,5045,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,18:50,,5047,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,18:53,,29,Limited Express,特急,Chichibu 29,ちちぶ 29号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,19:24,,5049,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,19:49,,5051,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,19:52,,33,Limited Express,特急,Chichibu 33,ちちぶ 33号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,20:33,,5053,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,20:52,,37,Limited Express,特急,Chichibu 37,ちちぶ 37号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,21:08,,5055,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,21:48,,5057,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,21:51,,41,Limited Express,特急,Chichibu 41,ちちぶ 41号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,22:36,,5059,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,22:47,,45,Limited Express,特急,Chichibu 45,ちちぶ 45号,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,23:11,,5061,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
+6,Seibu-Chichibu,西武秩父,saturday_holiday,Outbound,下り,23:57,,5063,Local,各駅停車,,,Seibu-Chichibu,西武秩父,
